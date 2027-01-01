@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etsy, Gumroad, Ko-fi o itch.io: cuál elegir según lo que vendes (España, 2027)</title>
+<meta name="description" content="Guía corta para elegir dónde vender descargas digitales desde España: qué plataforma encaja con imprimibles, juegos, ebooks o encargos, cuál te trae compradores, quién ingresa el IVA y cuánto te queda de una venta de 5 €. Datos comprobados el 1 de enero de 2027.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://resck0.github.io/vender-digital/cual-elegir.html">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#5d5d57;--line:#dcd9d0;--card:#fff;--acc:#0b5d4b;--acc2:#e7f2ee;--warn:#8a4b00;--warnbg:#fff4e0;--bar:#0b5d4b}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#eceae4;--mut:#a9a79f;--line:#3a3935;--card:#1f1f1d;--acc:#6fd0b6;--acc2:#1d2b27;--warn:#ffc46b;--warnbg:#2e2412;--bar:#6fd0b6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,header,footer{max-width:960px;margin:0 auto;padding:0 18px}
+header{padding-top:28px}
+h1{font-size:1.9rem;line-height:1.2;margin:.2em 0 .4em}
+h2{font-size:1.35rem;margin:2em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;margin:1.3em 0 .3em}
+p{margin:.6em 0}
+a{color:var(--acc)}
+small,.mut{color:var(--mut)}
+.aviso{background:var(--warnbg);color:var(--fg);border-left:4px solid var(--warn);padding:10px 14px;margin:14px 0;border-radius:4px;font-size:.95rem}
+.aviso strong{color:var(--warn)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 16px}
+label{display:block;font-size:.9rem;font-weight:600}
+label span{display:block;font-weight:400;color:var(--mut);font-size:.82rem}
+input[type=number],select{width:100%;margin-top:4px;padding:8px;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px}
+.chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:.9rem}
+.chk input{margin-top:5px}
+details{margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+th{font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;color:var(--mut)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.barra{height:8px;background:var(--acc2);border-radius:4px;min-width:90px}
+.barra i{display:block;height:8px;background:var(--bar);border-radius:4px}
+.neg{color:#b3261e}
+@media (prefers-color-scheme:dark){.neg{color:#ff8a80}}
+.tag{display:inline-block;font-size:.75rem;padding:1px 7px;border-radius:10px;background:var(--acc2);color:var(--acc);white-space:nowrap}
+.tag.t2{background:var(--warnbg);color:var(--warn)}
+sup a{text-decoration:none;font-size:.75rem}
+#res td:first-child,#res th:first-child{position:sticky;left:0;background:var(--bg);z-index:1}
+input[aria-invalid=true]{border-color:#b3261e;outline:2px solid #b3261e}
+@media (max-width:640px){
+#tar thead{display:none}
+#tar,#tar tbody{display:block}
+#tar tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0}
+#tar td{display:block;border:0;padding:3px 0;white-space:normal}
+#tar td:first-child{font-size:1.05rem;padding-bottom:6px}
+#tar td:nth-child(n+2)::before{display:block;color:var(--mut);font-size:.85rem}
+#tar td:nth-child(2)::before{content:"¿Te trae compradores?"}
+#tar td:nth-child(3)::before{content:"Qué se queda"}
+#tar td:nth-child(4)::before{content:"El IVA de tus ventas"}#tar td:nth-child(5)::before{content:"Cuándo cobras"}
+#tar td[colspan]::before{content:none}
+#res thead{display:none}
+#res,#res tbody{display:block}
+#res tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0}
+#res td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right;white-space:normal;position:static;background:none}
+#res td::before{content:attr(data-l);color:var(--mut);text-align:left;font-size:.85rem}
+#res td:first-child{font-size:1.05rem;padding-bottom:6px;justify-content:flex-start;position:static;background:none}
+#res td:first-child::before{content:none}
+#res td.mes{font-weight:700;font-size:1.05rem}
+#res td.b{display:none}
+#res .tag{white-space:normal}
+}
+ol.fuentes li{margin:.35em 0;font-size:.9rem;word-break:break-word}
+footer{padding:30px 18px 50px;color:var(--mut);font-size:.88rem}
+
+.out{display:grid;grid-template-columns:1fr auto;gap:6px 16px;font-variant-numeric:tabular-nums}
+.out dt{color:var(--mut)}
+.out dd{margin:0;text-align:right;font-weight:600}
+.out .tot{font-size:1.15rem;color:var(--acc)}
+#cob th{white-space:nowrap;width:1%;text-transform:none;font-size:.92rem;color:var(--fg)}
+@media (max-width:640px){#cob th,#cob td{display:block;border:0;padding:2px 0}#cob th{padding-top:10px}#cob tr{border-bottom:1px solid var(--line);display:block;padding-bottom:8px}#ej{font-size:.8rem}#ej th,#ej td{padding:6px 4px;white-space:normal}}
+@media (max-width:640px){#ej{font-size:.82rem}#ej th,#ej td{padding:6px 1px}#ej th{letter-spacing:0;text-transform:none}#ej td{white-space:nowrap}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="./">← Comparador de seis plataformas</a> · datos comprobados el <time datetime="2027-01-01">1 de enero de 2027</time></p>
+<h1>Etsy, Gumroad, Ko-fi o itch.io: cuál elegir según lo que vendes</h1>
+<p>Las cuatro sirven para vender descargas digitales desde España, pero no hacen lo mismo. La comisión es lo de menos: lo que las separa es <strong>si te traen compradores</strong>, <strong>quién se ocupa del IVA</strong> y <strong>para qué tipo de producto están hechas</strong>. Esta página te reparte en dos minutos; el detalle de cada una está en su propia página.</p>
+<div class="aviso">
+<strong>Quién hay detrás y cómo se ha hecho.</strong> Esta página la lleva un particular de Valencia que vende descargas digitales en Etsy y en itch.io. <strong>En Gumroad y en Ko-fi no hemos vendido:</strong> de esas dos solo contamos lo que dicen sus páginas oficiales. Se ha recogido y redactado <strong>con ayuda de una inteligencia artificial</strong> (Claude), comprobando cada cifra en su fuente.<br>
+<strong>Afiliación.</strong> En esta página <strong>no hay ningún enlace de afiliado</strong> y ninguna de las cuatro nos paga nada.<br>
+<strong>No es asesoramiento fiscal.</strong>
+</div>
+</header>
+
+<main>
+<h2 id="elige">Dos preguntas</h2>
+<div class="card">
+<div class="grid">
+<label>¿Qué vendes?
+<select id="que">
+<option value="imp">Imprimibles, clipart, plantillas, patrones</option>
+<option value="jue">Juegos o recursos para juegos, rol, cómics</option>
+<option value="ebo">Ebooks, guías, cursos, plantillas de trabajo</option>
+<option value="art">Ilustración con encargos, propinas o membresías</option>
+</select></label>
+<label>¿Tienes ya gente que te sigue?
+<span>Lista de correo, redes, un canal.</span>
+<select id="pub"><option value="no">No, empiezo de cero</option><option value="si">Sí</option></select></label>
+</div>
+<p id="rec" aria-live="polite" style="font-size:1.1rem;margin:16px 0 0"></p>
+</div>
+<p class="mut">Es una orientación, no una regla. Nada te obliga a quedarte con una sola: nosotros usamos dos a la vez.</p>
+
+<h2 id="tabla">Las cuatro, de un vistazo</h2>
+<div class="tw"><table id="tar">
+<thead><tr><th>Plataforma</th><th>¿Te trae compradores?</th><th>Qué se queda</th><th>El IVA de tus ventas</th><th>Cuándo cobras</th></tr></thead>
+<tbody>
+<tr><td><strong><a href="etsy.html">Etsy</a></strong><br><span class="tag">mercado</span></td>
+<td>Sí: es un mercado donde la gente busca. A cambio, compites dentro con muchas otras tiendas.</td>
+<td>0,20 $ por anuncio, 6,5 %, 4 % + 0,30 € de cobro, 0,88 % regulatorio y, sin NIF-IVA, IVA sobre todo eso.<sup><a href="#f1">1</a> <a href="#f2">2</a></sup></td>
+<td><span class="tag">Etsy</span> En las descargas lo cobra y lo ingresa Etsy.<sup><a href="#f3">3</a></sup></td>
+<td>En tu banco, según el calendario de depósitos de Etsy (no lo hemos comprobado).</td></tr>
+<tr><td><strong><a href="itch.html">itch.io</a></strong><br><span class="tag">mercado de juegos</span></td>
+<td>Sí, para juegos y lo que los rodea: tiene catálogo propio con búsqueda y etiquetas.<sup><a href="#f5">5</a></sup></td>
+<td>La parte que tú elijas, de 0 a 100 % (10 % por defecto), más 2,9 % + 0,30 $ de cobro.<sup><a href="#f4">4</a></sup></td>
+<td><span class="tag">itch.io</span> Lo ingresa itch.io si usas el modo «Collected by itch.io».<sup><a href="#f4">4</a></sup></td>
+<td>Lo pides tú, en dólares, por PayPal o Payoneer, desde 5 $. Antes hay que pasar una entrevista fiscal.<sup><a href="#f4">4</a></sup></td></tr>
+<tr><td><strong><a href="gumroad.html">Gumroad</a></strong><br><span class="tag">tu página + mercado</span></td>
+<td>Al principio no. Su mercado, Discover, se abre al llegar a 100 $ de saldo y pasar una revisión, y ahí se queda el 30 %.<sup><a href="#f8">8</a></sup></td>
+<td>10 % + 0,50 $, más 2,9 % + 0,30 $ de cobro con tarjeta.<sup><a href="#f6">6</a></sup></td>
+<td><span class="tag">Gumroad</span> Lo cobra y lo ingresa Gumroad. Ojo: en cuentas nuevas sale de tu precio.<sup><a href="#f7">7</a></sup></td>
+<td>En tu banco, en euros, los miércoles, desde 90 € de saldo.<sup><a href="#f9">9</a></sup></td></tr>
+<tr><td><strong><a href="ko-fi.html">Ko-fi</a></strong><br><span class="tag">tu página</span></td>
+<td>No cuentes con ello: es una página tuya y la difundes tú. En las páginas de ayuda que hemos leído no promete compradores.</td>
+<td>5 %, más lo que cobre Stripe (1,5 % + 0,25 €) o PayPal (2,90 % + 0,35 €).<sup><a href="#f10">10</a> <a href="#f13">13</a> <a href="#f14">14</a></sup></td>
+<td><span class="tag t2">Tú</span> Ko-fi no lo cobra ni lo ingresa: es trámite tuyo.<sup><a href="#f12">12</a></sup></td>
+<td>Al momento, en tu Stripe o PayPal, sin mínimo.<sup><a href="#f11">11</a></sup></td></tr>
+</tbody></table></div>
+
+<h2 id="queda">Lo que te queda de una venta</h2>
+<p class="mut">Descarga digital, comprador en España (IVA del 21 %), dólar a 0,90 € (valor de ejemplo). Son las mismas cuentas de las calculadoras de cada página.</p>
+<div class="tw"><table id="ej">
+<thead><tr><th class="n">Precio</th><th class="n">Etsy</th><th class="n">itch.io (10 %)</th><th class="n">Gumroad, IVA encima</th><th class="n">Gumroad, IVA incluido</th><th class="n">Ko-fi con Stripe</th></tr></thead>
+<tbody>
+<tr><td class="n">3,00 €</td><td class="n">1,98 €</td><td class="n">2,34 €</td><td class="n">1,89 €</td><td class="n">1,44 €</td><td class="n">2,55 €</td></tr>
+<tr><td class="n">5,00 €</td><td class="n">3,68 €</td><td class="n">4,09 €</td><td class="n">3,64 €</td><td class="n">2,88 €</td><td class="n">4,41 €</td></tr>
+<tr><td class="n">10,00 €</td><td class="n">7,94 €</td><td class="n">8,44 €</td><td class="n">7,99 €</td><td class="n">6,48 €</td><td class="n">9,07 €</td></tr>
+<tr><td class="n">20,00 €</td><td class="n">16,46 €</td><td class="n">17,15 €</td><td class="n">16,70 €</td><td class="n">13,68 €</td><td class="n">18,39 €</td></tr>
+</tbody></table></div>
+<div class="aviso"><strong>Léelo con cuidado: la columna más alta no es la mejor.</strong> Ko-fi deja más por venta porque no hace una cosa que las otras sí, ingresar el IVA, y porque los compradores los llevas tú. En Etsy va incluida la renovación de 0,20 $ que se cobra con cada venta, pero no la de los anuncios que no venden, cada cuatro meses. En itch.io falta lo que cueste enviarte el dinero y cambiarlo a euros, y la retención si no completas la entrevista fiscal. Ninguna cifra incluye tus impuestos. Con tus propios números: <a href="./">calculadora general</a>.</div>
+
+<h2 id="casos">Según lo que vendes</h2>
+<h3>Imprimibles, clipart, plantillas, patrones</h3>
+<p><strong>Etsy.</strong> Es donde ya se buscan estas cosas, y Etsy se ocupa del IVA de las descargas. En precios bajos se queda bastante (de 3 € te deja 1,98 €) y abrir tienda nos costó 17 € (dato propio, 29-12-2026). <a href="etsy.html">Todas las tarifas de Etsy y qué precio poner</a>.</p>
+<h3>Juegos, recursos para juegos, rol en PDF, cómics</h3>
+<p><strong>itch.io.</strong> Está hecha para eso, tú decides qué parte le das y puede ingresar ella el IVA. Lo incómodo está al cobrar: dólares, entrevista fiscal y PayPal o Payoneer. Si has usado IA para generar recursos, hay que declararlo. <a href="itch.html">Cómo se cobra en itch.io desde España</a>.</p>
+<h3>Ebooks, guías, cursos, plantillas de trabajo</h3>
+<p><strong>Gumroad, si ya tienes a quién vender.</strong> Te da página de venta, se ocupa ella del IVA y paga en euros a tu banco. Es cara en precios bajos (0,50 $ + 0,30 $ fijos por venta) y hay que mirar el ajuste del IVA el primer día. <a href="gumroad.html">Comisiones de Gumroad y el ajuste del IVA</a>.</p>
+<h3>Ilustración con seguidores: propinas, encargos, membresías</h3>
+<p><strong>Ko-fi.</strong> Es sencilla, de las que menos se quedan, y cobras al momento. El precio es que el IVA lo llevas tú, y que las cuentas nuevas pagan un 5 % también en las propinas si no lo quitan. <a href="ko-fi.html">Comisiones de Ko-fi y cómo va el IVA</a>.</p>
+<h3>¿Y si no tengo público?</h3>
+<p>Entonces la pregunta importante es la primera columna de la tabla. Gumroad y Ko-fi son páginas de venta: sin gente que llegue desde fuera, no venden solas. Etsy e itch.io tienen compradores dentro, lo que no garantiza que te encuentren a ti. No tenemos datos propios de cuánto se vende en cada una y no vamos a inventarlos.</p>
+<h3>¿Y Payhip o Sellfy?</h3>
+<p>Son tiendas propias con cuota mensual opcional o fija. Salen a cuenta cuando ya vendes con regularidad. Están en <a href="./">la calculadora general</a>, con sus cifras.</p>
+
+<h2 id="comprobado">Qué está comprobado y qué no</h2>
+<ul>
+<li><strong>Comprobado el 1-1-2027 en las páginas oficiales de cada plataforma:</strong> las comisiones, quién ingresa el IVA, los mínimos y la forma de cobro de la tabla.</li>
+<li><strong>Comprobado por cálculo:</strong> las cifras de «lo que te queda» salen de las calculadoras de las otras páginas de este sitio, con los supuestos que cada una declara (entre ellos, un 21 % de IVA sobre las tarifas de Etsy).</li>
+<li><strong>Dato propio:</strong> los 17 € de abrir tienda en Etsy; que usamos Etsy e itch.io a la vez.</li>
+<li><strong>Opinión nuestra, no dato:</strong> que Ko-fi no trae compradores (no lo afirma ni lo niega ninguna fuente leída) y el reparto de «según lo que vendes». Se apoya en para qué está hecha cada plataforma según sus propias páginas, no en cifras de ventas.</li>
+<li><strong>Sin comprobar:</strong> cuánto se vende de verdad en cada una; el calendario de depósitos de Etsy; nada contra ventas reales en Gumroad ni en Ko-fi.</li>
+</ul>
+
+<h2 id="fuentes">Fuentes</h2>
+<p class="mut">Todas consultadas el 1 de enero de 2027. Cada página de detalle tiene su lista completa.</p>
+<ol class="fuentes">
+<li id="f1">Etsy, «Política de tarifas y pagos» (última actualización: 5-10-2026): <a href="https://www.etsy.com/es/legal/fees/" rel="noopener">etsy.com/es/legal/fees</a></li>
+<li id="f2">Etsy, «¿Qué es un coste operativo regulatorio?»: <a href="https://help.etsy.com/hc/es/articles/1500011073202" rel="noopener">help.etsy.com/hc/es/articles/1500011073202</a></li>
+<li id="f3">Etsy, «Cómo funciona el IVA en los artículos digitales»: <a href="https://help.etsy.com/hc/es/articles/115015587567" rel="noopener">help.etsy.com/hc/es/articles/115015587567</a></li>
+<li id="f4">itch.io, «Accepting payments»: <a href="https://itch.io/docs/creators/payments" rel="noopener">itch.io/docs/creators/payments</a></li>
+<li id="f5">itch.io, «Quality guidelines» (qué hace falta para salir en su catálogo y la declaración de IA): <a href="https://itch.io/docs/creators/quality-guidelines" rel="noopener">itch.io/docs/creators/quality-guidelines</a></li>
+<li id="f6">Gumroad, «Gumroad's fees»: <a href="https://gumroad.com/help/article/66-gumroads-fees" rel="noopener">gumroad.com/help/article/66-gumroads-fees</a></li>
+<li id="f7">Gumroad, «Sales tax on Gumroad»: <a href="https://gumroad.com/help/article/121-sales-tax-on-gumroad" rel="noopener">gumroad.com/help/article/121-sales-tax-on-gumroad</a></li>
+<li id="f8">Gumroad, «Gumroad Discover»: <a href="https://gumroad.com/help/article/79-gumroad-discover" rel="noopener">gumroad.com/help/article/79-gumroad-discover</a></li>
+<li id="f9">Gumroad, «Getting paid by Gumroad»: <a href="https://gumroad.com/help/article/13-getting-paid" rel="noopener">gumroad.com/help/article/13-getting-paid</a></li>
+<li id="f10">Ko-fi, «Does Ko-fi take a fee?»: <a href="https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee" rel="noopener">help.ko-fi.com/…/Does-Ko-fi-take-a-fee</a></li>
+<li id="f11">Ko-fi, «How do I get paid?»: <a href="https://help.ko-fi.com/hc/en-us/articles/115003980093-How-do-I-get-paid" rel="noopener">help.ko-fi.com/…/How-do-I-get-paid</a></li>
+<li id="f12">Ko-fi, «How tax works on Ko-fi»: <a href="https://help.ko-fi.com/hc/en-us/articles/10792069957661-How-tax-works-on-Ko-fi" rel="noopener">help.ko-fi.com/…/How-tax-works-on-Ko-fi</a></li>
+<li id="f13">Stripe España, tarifas: <a href="https://stripe.com/es/pricing" rel="noopener">stripe.com/es/pricing</a></li>
+<li id="f14">PayPal España, tarifas de vendedor (actualizada el 4-11-2026): <a href="https://www.paypal.com/es/business/paypal-business-fees" rel="noopener">paypal.com/es/business/paypal-business-fees</a></li>
+</ol>
+</main>
+
+<footer>
+<p>Página sin cookies, sin rastreadores y sin anuncios. Etsy, itch.io, Gumroad, Ko-fi, Stripe y PayPal son marcas de sus dueños y se citan solo para compararlas; esta página no tiene relación con ninguna de ellas.</p>
+<p>Datos del 1 de enero de 2027. Hecha con ayuda de IA y revisada dato a dato contra las fuentes enlazadas.</p>
+<p>Del mismo autor: <a href="https://resck0.github.io/sale-a-cuenta/">Sale a cuenta</a>, calculadoras gratis para poner precios.</p>
+</footer>
+
+<script>
+"use strict";
+var REC={
+ imp:{no:["Etsy","etsy.html","Es donde ya se buscan estas cosas y se ocupa del IVA de las descargas. Cuenta con 0,20 $ por anuncio y con que abrir tienda puede costar dinero."],
+      si:["Etsy, y una página propia para tu público","etsy.html","Etsy para que te encuentre gente nueva. A quien ya te sigue puedes mandarlo a Ko-fi, donde te queda más por venta si aceptas llevar tú el IVA: mira la tabla de abajo."]},
+ jue:{no:["itch.io","itch.html","Está hecha para juegos y lo que los rodea, y tiene catálogo propio. Prepárate para cobrar en dólares y pasar la entrevista fiscal."],
+      si:["itch.io","itch.html","La misma, y con público propio puedes bajar la parte que le das: tú eliges entre 0 y 100 %."]},
+ ebo:{no:["Gumroad, llevando tú los compradores","gumroad.html","Te da la página de venta e ingresa el IVA, pero su mercado no se abre hasta llegar a 100 $ de saldo: al principio los compradores los traes tú. Si lo tuyo es una plantilla o un imprimible, mira antes Etsy en la tabla de abajo."],
+      si:["Gumroad","gumroad.html","Página de venta, el IVA lo ingresa Gumroad y cobras en euros en tu banco. Mira el ajuste del IVA el primer día."]},
+ art:{no:["Ko-fi, llevando tú los compradores","ko-fi.html","Es sencilla para propinas y encargos, pero cuenta con vender solo a quien tú lleves. Para descargas sueltas, Etsy te da más escaparate."],
+      si:["Ko-fi","ko-fi.html","Propinas, encargos, membresías y tienda en una sola página, cobrando al momento. El IVA lo llevas tú: configúralo antes de la primera venta."]}
+};
+function recomienda(que,pub){return REC[que][pub];}
+if(typeof module!=="undefined"){module.exports={recomienda:recomienda,REC:REC};}
+else(function(){
+  function g(id){return document.getElementById(id);}
+  function pinta(){
+    var r=recomienda(g("que").value,g("pub").value),p=g("rec");p.textContent="";
+    var s=document.createElement("strong");s.textContent=r[0]+". ";p.appendChild(s);
+    p.appendChild(document.createTextNode(r[2]+" "));
+    var a=document.createElement("a");a.href=r[1];a.textContent="Ver el detalle";p.appendChild(a);p.appendChild(document.createTextNode("."));
+  }
+  ["que","pub"].forEach(function(id){g(id).addEventListener("change",pinta);});
+  pinta();
+})();
+</script>
+</body>
+</html>
