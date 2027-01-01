@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cuánto te queda de cada venta? Etsy, itch.io, Gumroad, Payhip, Ko-fi y Sellfy desde España (2027)</title>
+<link rel="canonical" href="https://resck0.github.io/vender-digital/">
+<meta name="description" content="Calculadora y tabla con las comisiones oficiales de Etsy, itch.io, Gumroad, Payhip, Ko-fi y Sellfy para quien vende productos digitales desde España: lo que te queda por venta, quién ingresa el IVA y cuánto cuesta empezar. Cada dato con su fuente, comprobado el 1 de enero de 2027.">
+<meta name="robots" content="index,follow">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#5d5d57;--line:#dcd9d0;--card:#fff;--acc:#0b5d4b;--acc2:#e7f2ee;--warn:#8a4b00;--warnbg:#fff4e0;--bar:#0b5d4b}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#eceae4;--mut:#a9a79f;--line:#3a3935;--card:#1f1f1d;--acc:#6fd0b6;--acc2:#1d2b27;--warn:#ffc46b;--warnbg:#2e2412;--bar:#6fd0b6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,header,footer{max-width:960px;margin:0 auto;padding:0 18px}
+header{padding-top:28px}
+h1{font-size:1.9rem;line-height:1.2;margin:.2em 0 .4em}
+h2{font-size:1.35rem;margin:2em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;margin:1.3em 0 .3em}
+p{margin:.6em 0}
+a{color:var(--acc)}
+small,.mut{color:var(--mut)}
+.aviso{background:var(--warnbg);color:var(--fg);border-left:4px solid var(--warn);padding:10px 14px;margin:14px 0;border-radius:4px;font-size:.95rem}
+.aviso strong{color:var(--warn)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 16px}
+label{display:block;font-size:.9rem;font-weight:600}
+label span{display:block;font-weight:400;color:var(--mut);font-size:.82rem}
+input[type=number],select{width:100%;margin-top:4px;padding:8px;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px}
+.chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:.9rem}
+.chk input{margin-top:5px}
+details{margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+th{font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;color:var(--mut)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.barra{height:8px;background:var(--acc2);border-radius:4px;min-width:90px}
+.barra i{display:block;height:8px;background:var(--bar);border-radius:4px}
+.neg{color:#b3261e}
+@media (prefers-color-scheme:dark){.neg{color:#ff8a80}}
+.tag{display:inline-block;font-size:.75rem;padding:1px 7px;border-radius:10px;background:var(--acc2);color:var(--acc);white-space:nowrap}
+.tag.t2{background:var(--warnbg);color:var(--warn)}
+sup a{text-decoration:none;font-size:.75rem}
+#res td:first-child,#res th:first-child{position:sticky;left:0;background:var(--bg);z-index:1}
+input[aria-invalid=true]{border-color:#b3261e;outline:2px solid #b3261e}
+@media (max-width:640px){#res td:nth-child(6),#res th:nth-child(6){display:none}#res th,#res td{padding:8px 6px}#res .tag{white-space:normal}}
+ol.fuentes li{margin:.35em 0;font-size:.9rem;word-break:break-word}
+footer{padding:30px 18px 50px;color:var(--mut);font-size:.88rem}
+</style>
+</head>
+<body>
+<header>
+<p class="mut">Guía independiente · datos comprobados el <time datetime="2027-01-01">1 de enero de 2027</time></p>
+<h1>¿Cuánto te queda de cada venta? Seis sitios para vender productos digitales, vistos desde España</h1>
+<p>Si haces imprimibles, clipart, plantillas, recursos para juegos o PDF y vives en España, esta página te dice tres cosas de Etsy, itch.io, Gumroad, Payhip, Ko-fi y Sellfy: <strong>cuánto se queda cada uno</strong>, <strong>quién ingresa el IVA</strong> de tus ventas y <strong>cuánto cuesta empezar</strong>. Todas las cifras salen de la página oficial de cada servicio y llevan su enlace.</p>
+
+<div class="aviso" id="transparencia">
+<strong>Quién hay detrás y cómo se ha hecho.</strong> Esta página la lleva un particular de Valencia que tiene tienda en Etsy (abierta en diciembre de 2026) y cuenta de vendedor en itch.io. <strong>No hemos vendido en Gumroad, Payhip, Ko-fi ni Sellfy:</strong> de esos cuatro solo contamos lo que dicen sus páginas oficiales. La recogida de datos y la redacción se han hecho <strong>con ayuda de una inteligencia artificial</strong> (Claude), comprobando cada cifra en su fuente.<br>
+<strong>Afiliación.</strong> Hoy <strong>ningún enlace de esta página es de afiliado</strong> y nadie nos paga por aparecer. Si más adelante nos damos de alta en el programa de socios de alguna plataforma, ese enlace llevará la palabra «(afiliado)» a su lado y lo diremos aquí. El orden de la tabla lo pone la calculadora con tus números, no nosotros.<br>
+<strong>No es asesoramiento fiscal.</strong> Explicamos lo que publican las plataformas y la Agencia Tributaria; tu caso concreto consúltalo con un asesor o con la propia Agencia.
+</div>
+</header>
+
+<main>
+<h2 id="calculadora">Calculadora: lo que te queda</h2>
+<p>Pon tu precio y cuántas ventas esperas al mes. El resultado se ordena solo, de más a menos dinero para ti. Nada de lo que escribes sale de tu navegador: la página no tiene rastreadores, cookies ni formularios.</p>
+
+<div class="card">
+<div class="grid">
+<label>Precio del producto (€), sin IVA
+<span>Lo que tú quieres cobrar. El IVA va aparte, encima.</span>
+<input type="number" id="p" value="5" min="0.5" step="0.5"></label>
+<label>Ventas al mes
+<span>Sé prudente: empezando, pueden ser 0.</span>
+<input type="number" id="n" value="20" min="0" step="1"></label>
+<label>IVA que paga el comprador (%)
+<span>21 si compra desde España. Pon 0 si está fuera de la UE.</span>
+<input type="number" id="v" value="21" min="0" max="27" step="1"></label>
+<label>Cambio: 1 dólar = … euros
+<span>Valor de ejemplo, no es un dato: pon el de hoy.</span>
+<input type="number" id="fx" value="0.90" min="0.5" max="1.5" step="0.01"></label>
+</div>
+<details>
+<summary>Ajustes finos (planes, cobro con tarjeta o PayPal, publicidad…)</summary>
+<div class="grid" style="margin-top:12px">
+<label>Cobro en Payhip, Ko-fi y Sellfy
+<span>Ahí cobras tú con tu propia cuenta.</span>
+<select id="proc"><option value="stripe">Stripe (tarjeta del EEE): 1,5 % + 0,25 €</option><option value="paypal">PayPal (comprador del EEE): 2,90 % + 0,35 €</option></select></label>
+<label>Plan de Payhip
+<select id="ph"><option value="free">Free: 0 $/mes + 5 %</option><option value="plus">Plus: 29 $/mes + 2 %</option><option value="pro">Pro: 99 $/mes + 0 %</option></select></label>
+<label>Plan de Ko-fi
+<select id="kf"><option value="std">Gratis / Standard: 5 % en tienda</option><option value="gold">Gold: 12 $/mes + 0 %</option></select></label>
+<label>Parte que das a itch.io (%)
+<span>Tú eliges entre 0 y 100. Por defecto, 10.</span>
+<input type="number" id="it" value="10" min="0" max="100" step="1"></label>
+<label>Etsy: anuncios activos
+<span>Cada anuncio cuesta 0,20 $ cada cuatro meses.</span>
+<input type="number" id="la" value="10" min="0" step="1"></label>
+<label>Etsy: ventas que llegan por Publicidad offsite (%)
+<span>Sobre esas ventas Etsy cobra un 15 % más. Puedes darte de baja.</span>
+<input type="number" id="off" value="0" min="0" max="100" step="5"></label>
+<label>Gumroad: ventas que llegan por Discover (%)
+<span>Esas pagan un 30 % fijo en vez de la tarifa normal.</span>
+<input type="number" id="disc" value="0" min="0" max="100" step="5"></label>
+<label class="chk"><input type="checkbox" id="ivf" checked><span style="color:var(--fg);font-size:.9rem">Etsy me cobra IVA sobre sus tarifas (no le he dado un NIF-IVA). Calculado al 21 %: el tipo es un supuesto nuestro, Etsy no lo publica en su artículo.</span></label>
+</div>
+</details>
+</div>
+
+<div class="tw"><table id="res" aria-live="polite">
+<thead><tr><th>Plataforma</th><th class="n">Te queda por venta</th><th class="n">% del precio</th><th class="n">Cuota fija al mes</th><th class="n">Te queda al mes</th><th></th><th>El IVA de la venta</th></tr></thead>
+<tbody></tbody></table></div>
+<p class="mut" id="nota-res"></p>
+
+<div class="aviso"><strong>Qué NO incluye el cálculo.</strong> Tus impuestos (IRPF, cuota de autónomos si te corresponde), el coste de cambiar dólares a euros al cobrar en itch.io y Gumroad, las comisiones por retirar el dinero, los reembolsos y el coste de abrir tienda (lo tienes en la tabla de abajo). En Ko-fi y Sellfy el IVA lo cobras tú y lo tienes que ingresar tú: la calculadora ya lo aparta, pero el trámite es tuyo.</div>
+
+<details>
+<summary>Cómo calcula cada fila (fórmulas)</summary>
+<div class="tw"><table>
+<thead><tr><th>Plataforma</th><th>Lo que resta la calculadora de tu precio</th></tr></thead>
+<tbody>
+<tr><td>Etsy</td><td>6,5 % de transacción + 0,88 % de coste regulatorio (España) + cobro del 4 % + 0,30 € calculado sobre precio más IVA + 0,20 $ de renovación del anuncio en cada venta. Si marcas la casilla, 21 % de IVA sobre todas esas tarifas. Cuota fija: 0,20 $ por anuncio cada cuatro meses. Publicidad offsite: 15 % sobre la parte de ventas que indiques.<sup><a href="#f1">1</a> <a href="#f2">2</a> <a href="#f3">3</a> <a href="#f4">4</a></sup></td></tr>
+<tr><td>itch.io</td><td>El porcentaje que tú eliges (10 % por defecto) + cobro del 2,9 % + 0,30 $. itch.io no dice si ese 2,9 % se calcula con el IVA incluido; aquí se aplica sobre tu precio.<sup><a href="#f6">6</a></sup></td></tr>
+<tr><td>Gumroad</td><td>Venta directa: 10 % + 0,50 $, más cobro con tarjeta del 2,9 % + 0,30 $ (aplicado aquí sobre tu precio). Venta por Discover: 30 % fijo, que ya incluye el cobro.<sup><a href="#f9">9</a></sup></td></tr>
+<tr><td>Payhip</td><td>5 %, 2 % o 0 % según el plan + lo que cobre Stripe o PayPal, calculado sobre precio más IVA (el comprador paga las dos cosas).<sup><a href="#f10">10</a> <a href="#f15">15</a> <a href="#f16">16</a></sup></td></tr>
+<tr><td>Ko-fi</td><td>5 % en ventas de tienda (0 % con Gold) + Stripe o PayPal sobre precio más IVA.<sup><a href="#f12">12</a></sup></td></tr>
+<tr><td>Sellfy</td><td>0 % de comisión + Stripe o PayPal sobre precio más IVA. Cuota fija: 29 $ al mes (plan Starter pagado mes a mes).<sup><a href="#f14">14</a></sup></td></tr>
+</tbody></table></div>
+<p class="mut">Los importes en dólares se pasan a euros con el cambio que escribes arriba. Las tarifas de Stripe y PayPal son las publicadas para cuentas españolas y compradores del Espacio Económico Europeo; con tarjetas o compradores de fuera son más altas.</p>
+</details>
+
+<h2 id="tabla">La tabla: comisiones, IVA y coste de empezar</h2>
+<div class="tw"><table>
+<thead><tr><th>Plataforma</th><th>Comisión por venta</th><th>Cuota fija</th><th>¿Quién ingresa el IVA de la venta?</th><th>Coste de empezar</th><th>Cómo cobras</th></tr></thead>
+<tbody>
+<tr><td><strong>Etsy</strong><br><span class="tag">mercado con compradores</span></td>
+<td>6,5 % + 0,88 % (España) + cobro 4 % + 0,30 €.<sup><a href="#f1">1</a> <a href="#f2">2</a> <a href="#f3">3</a></sup> Más IVA sobre las tarifas si no has dado un NIF-IVA.<sup><a href="#f4">4</a></sup></td>
+<td>0,20 $ por anuncio cada 4 meses y en cada venta.<sup><a href="#f1">1</a></sup></td>
+<td><span class="tag">Etsy</span> Recauda y remite el IVA de las descargas digitales a compradores de la UE.<sup><a href="#f5">5</a></sup></td>
+<td>Tarifa por creación de tienda: la política no da el importe.<sup><a href="#f1">1</a></sup> <strong>A nosotros nos cobró 17 € el 29-12-2026</strong> (dato propio; puede variar).</td>
+<td>En euros, a tu banco, con Etsy Payments.</td></tr>
+<tr><td><strong>itch.io</strong><br><span class="tag">mercado de juegos y recursos</span></td>
+<td>Lo que tú decidas, de 0 % a 100 % (10 % por defecto) + cobro 2,9 % + 0,30 $.<sup><a href="#f6">6</a> <a href="#f7">7</a></sup></td>
+<td>Ninguna.</td>
+<td><span class="tag">itch.io</span> en el modo «Collected by itch.io». <span class="tag t2">Tú</span> en el modo «Direct to you».<sup><a href="#f6">6</a></sup></td>
+<td>0 €. Al hacer la entrevista fiscal se aplica una vez un cargo de 3 $.<sup><a href="#f6">6</a></sup></td>
+<td>En dólares, por PayPal o Payoneer, desde 5 $ y pidiéndolo tú; la revisión tarda de 10 a 14 días.<sup><a href="#f6">6</a></sup></td></tr>
+<tr><td><strong>Gumroad</strong><br><span class="tag">tu página + mercado</span></td>
+<td>10 % + 0,50 $, más tarjeta 2,9 % + 0,30 $. Por Discover, 30 % fijo.<sup><a href="#f8">8</a> <a href="#f9">9</a></sup></td>
+<td>Ninguna.<sup><a href="#f8">8</a></sup></td>
+<td><span class="tag">Gumroad</span> Es el «merchant of record» desde el 1-1-2025: recauda y remite.<sup><a href="#f8">8</a></sup></td>
+<td>0 €.</td>
+<td>Según país: transferencia o PayPal. No hemos podido leer el mínimo ni las comisiones de retirada.</td></tr>
+<tr><td><strong>Payhip</strong><br><span class="tag">tu tienda</span></td>
+<td>5 % (Free), 2 % (Plus) o 0 % (Pro) + Stripe o PayPal.<sup><a href="#f10">10</a></sup></td>
+<td>0 $, 29 $ o 99 $ al mes.<sup><a href="#f10">10</a></sup></td>
+<td><span class="tag">Payhip</span> Recauda, declara y remite el IVA digital de la UE y del Reino Unido (viene activado; se puede desactivar).<sup><a href="#f10">10</a> <a href="#f11">11</a></sup></td>
+<td>0 €.</td>
+<td>Al momento, en tu propio Stripe o PayPal.<sup><a href="#f10">10</a></sup></td></tr>
+<tr><td><strong>Ko-fi</strong><br><span class="tag">tu página</span></td>
+<td>5 % en tienda (0 % con Gold) + Stripe o PayPal.<sup><a href="#f12">12</a></sup></td>
+<td>0 $ o 12 $ al mes (Gold).<sup><a href="#f12">12</a></sup></td>
+<td><span class="tag t2">Tú</span> Ko-fi no recauda ni remite el IVA; solo te deja añadirlo al precio.<sup><a href="#f13">13</a></sup></td>
+<td>0 €.</td>
+<td>Al momento, en tu propio Stripe o PayPal.<sup><a href="#f12">12</a></sup></td></tr>
+<tr><td><strong>Sellfy</strong><br><span class="tag">tu tienda, cuota fija</span></td>
+<td>0 % + Stripe o PayPal.<sup><a href="#f14">14</a></sup></td>
+<td>29 $ al mes (22 $ si pagas el año), hasta 10.000 $ de ventas al año.<sup><a href="#f14">14</a></sup></td>
+<td><span class="tag t2">Tú</span> (lo entendemos así): ofrece «ajustes de IVA», pero su página de precios no dice que lo ingrese por ti.<sup><a href="#f14">14</a></sup></td>
+<td>La primera cuota.</td>
+<td>En tu propio Stripe o PayPal, sin retención.<sup><a href="#f14">14</a></sup></td></tr>
+</tbody></table></div>
+
+<div class="aviso"><strong>Lemon Squeezy ya no es opción.</strong> Muchas comparativas la siguen recomendando. Su propia web avisa de que <strong>no acepta altas nuevas y cierra el 31 de marzo de 2027</strong>.<sup><a href="#f17">17</a></sup></div>
+
+<h2 id="decidir">Cómo decidir en dos minutos</h2>
+<h3>1. ¿Tienes ya gente que te sigue?</h3>
+<p><strong>No.</strong> Entonces lo que necesitas es que alguien te encuentre, y eso solo lo dan los mercados: Etsy (imprimibles, clipart, plantillas) e itch.io (juegos, recursos para juegos, rol). Son los que más descuentan por venta en precios bajos, pero una tienda propia sin visitas vende cero. Cuenta en Etsy con el coste de abrir la tienda y con 0,20 $ por anuncio.</p>
+<p><strong>Sí</strong> (lista de correo, redes, un canal). Entonces manda la comisión: mira la calculadora con tus números. Con pocas ventas suele salir mejor una tienda sin cuota (Payhip Free, Ko-fi); una cuota fija como la de Sellfy o Payhip Plus solo compensa a partir de cierto volumen, y la calculadora te dice cuál.</p>
+<h3>2. ¿Quieres olvidarte del IVA de cada venta?</h3>
+<p>En Etsy, en itch.io (modo «Collected by itch.io»), en Gumroad y en Payhip la plataforma cobra el IVA al comprador y lo ingresa ella.<sup><a href="#f5">5</a> <a href="#f6">6</a> <a href="#f8">8</a> <a href="#f11">11</a></sup> En Ko-fi el dinero te llega entero y el IVA es cosa tuya.<sup><a href="#f13">13</a></sup> Eso no es un detalle: los productos digitales vendidos a particulares de otros países de la UE tributan donde está el cliente, con una excepción mientras no pases de 10.000 € al año en ese tipo de ventas (entonces tributan en España), y por encima hay que declararlo con la ventanilla única, modelo 369, cada trimestre.<sup><a href="#f18">18</a> <a href="#f19">19</a></sup></p>
+<h3>3. ¿Precio bajo o precio alto?</h3>
+<p>Las partes fijas (0,30 €, 0,50 $, 0,20 $) pesan mucho en productos baratos. Prueba en la calculadora 2 € y 20 €: el orden cambia. Gumroad, con 0,50 $ + 0,30 $ fijos por venta, es el que peor lleva los precios de 1 a 3 €.</p>
+<h3>Lo que conviene saber antes de abrir nada</h3>
+<ul>
+<li><strong>Que la plataforma ingrese el IVA no te quita tus obligaciones.</strong> Lo que cobras es un ingreso tuyo. La Agencia Tributaria indica que quien va a desarrollar una actividad económica presenta el modelo 036 de alta en el censo.<sup><a href="#f21">21</a></sup> Si tienes dudas sobre si lo tuyo es «actividad económica» o sobre la cuota de autónomos, pregunta a un asesor: aquí no lo resolvemos.</li>
+<li><strong>Hacienda recibe datos de las plataformas.</strong> La norma europea DAC7 obliga a los operadores de plataformas a comunicar información de sus vendedores. La propia Agencia aclara que no es un impuesto nuevo y que no cambia las obligaciones que ya tenías.<sup><a href="#f20">20</a></sup></li>
+<li><strong>Si usas IA para crear, dilo.</strong> itch.io pide marcarlo en la ficha y lo exige de forma estricta en recursos para juegos, bandas sonoras, cómics y libros.<sup><a href="#f7">7</a></sup> Mira la norma de cada sitio antes de subir nada.</li>
+<li><strong>En Etsy, pon los precios en euros.</strong> Si anuncias en otra moneda distinta de la de tu cuenta, hay un 2,5 % de conversión.<sup><a href="#f1">1</a></sup></li>
+</ul>
+
+<h2 id="comprobado">Qué está comprobado y qué no</h2>
+<ul>
+<li><strong>Comprobado en la página oficial el 1-1-2027:</strong> todas las tarifas de la tabla, con su enlace abajo.</li>
+<li><strong>Dato propio:</strong> los 17 € de creación de tienda en Etsy (cobrados en nuestra cuenta el 29-12-2026). Etsy dice que esa tarifa puede cambiar o no cobrarse.</li>
+<li><strong>Supuestos nuestros, señalados:</strong> el 21 % de IVA sobre las tarifas de Etsy; que el cobro con tarjeta de itch.io y Gumroad se calcula sobre el precio sin IVA; el cambio dólar-euro.</li>
+<li><strong>Sin comprobar:</strong> ninguna cifra está contrastada con un extracto real de ventas; comisiones de retirada de Gumroad y de PayPal o Payoneer en itch.io; la retención fiscal de EE. UU. en itch.io para un vendedor español (depende de la entrevista fiscal).</li>
+<li><strong>Si ves un error</strong> o una tarifa ha cambiado, la fecha de arriba te dice de cuándo son los datos: fíate siempre de la página oficial enlazada.</li>
+</ul>
+
+<h2 id="enlaces">Las seis plataformas</h2>
+<p class="mut">Enlaces normales a la web oficial, sin afiliación.</p>
+<ul>
+<li><a href="https://www.etsy.com/es/sell" rel="noopener" data-afiliado="no">Etsy: vender</a></li>
+<li><a href="https://itch.io/docs/creators/getting-started" rel="noopener" data-afiliado="no">itch.io: guía para creadores</a></li>
+<li><a href="https://gumroad.com/pricing" rel="noopener" data-afiliado="no">Gumroad: precios</a></li>
+<!-- AFILIADO-PENDIENTE payhip: cuando haya alta en el programa de socios, cambiar href por el enlace personal y añadir « (afiliado)» al texto -->
+<li><a href="https://payhip.com/pricing" rel="noopener" data-afiliado="pendiente-payhip">Payhip: precios</a></li>
+<li><a href="https://ko-fi.com/pricing" rel="noopener" data-afiliado="no">Ko-fi: precios</a></li>
+<!-- AFILIADO-PENDIENTE sellfy: cuando haya alta en el programa de afiliados, cambiar href por el enlace personal y añadir « (afiliado)» al texto -->
+<li><a href="https://sellfy.com/pricing/" rel="noopener" data-afiliado="pendiente-sellfy">Sellfy: precios</a></li>
+</ul>
+
+<h2 id="fuentes">Fuentes</h2>
+<p class="mut">Todas consultadas el 1 de enero de 2027. Entre paréntesis, la fecha que muestra la propia página cuando la tiene.</p>
+<ol class="fuentes">
+<li id="f1">Etsy, «Política de tarifas y pagos»: <a href="https://www.etsy.com/es/legal/fees/" rel="noopener">etsy.com/es/legal/fees</a></li>
+<li id="f2">Etsy, «Política de Etsy Payments», tabla de tarifas por procesamiento por país (España: 4 % + 0,30 EUR): <a href="https://www.etsy.com/es/legal/etsy-payments/" rel="noopener">etsy.com/es/legal/etsy-payments</a></li>
+<li id="f3">Etsy, «¿Qué es un coste operativo regulatorio?» (España: 0,88 %): <a href="https://help.etsy.com/hc/es/articles/1500011073202" rel="noopener">help.etsy.com/hc/es/articles/1500011073202</a></li>
+<li id="f4">Etsy, «Cómo se recauda el IVA sobre las tarifas de vendedor»: <a href="https://help.etsy.com/hc/es/articles/360040584433" rel="noopener">help.etsy.com/hc/es/articles/360040584433</a></li>
+<li id="f5">Etsy, «Cómo funciona el IVA en los artículos digitales»: <a href="https://help.etsy.com/hc/es/articles/115015587567" rel="noopener">help.etsy.com/hc/es/articles/115015587567</a></li>
+<li id="f6">itch.io, «Accepting payments» (reparto, modos de cobro, IVA, retiradas, entrevista fiscal): <a href="https://itch.io/docs/creators/payments" rel="noopener">itch.io/docs/creators/payments</a></li>
+<li id="f7">itch.io, «Quality guidelines» (declaración de IA): <a href="https://itch.io/docs/creators/quality-guidelines" rel="noopener">itch.io/docs/creators/quality-guidelines</a>; reparto por defecto del 10 %: <a href="https://itch.io/updates/introducing-open-revenue-sharing" rel="noopener">itch.io/updates/introducing-open-revenue-sharing</a> (4-3-2015)</li>
+<li id="f8">Gumroad, «Pricing»: <a href="https://gumroad.com/pricing" rel="noopener">gumroad.com/pricing</a></li>
+<li id="f9">Gumroad, «Gumroad's fees»: <a href="https://gumroad.com/help/article/66-gumroads-fees" rel="noopener">gumroad.com/help/article/66-gumroads-fees</a></li>
+<li id="f10">Payhip, «Pricing»: <a href="https://payhip.com/pricing" rel="noopener">payhip.com/pricing</a></li>
+<li id="f11">Payhip, «Digital EU VAT &amp; UK VAT» (actualizada el 29-10-2026): <a href="https://help.payhip.com/article/127-digital-eu-vat" rel="noopener">help.payhip.com/article/127-digital-eu-vat</a></li>
+<li id="f12">Ko-fi, «Pricing»: <a href="https://ko-fi.com/pricing" rel="noopener">ko-fi.com/pricing</a></li>
+<li id="f13">Ko-fi, «How tax works on Ko-fi»: <a href="https://help.ko-fi.com/hc/en-us/articles/10792069957661-How-tax-works-on-Ko-fi" rel="noopener">help.ko-fi.com/…/How-tax-works-on-Ko-fi</a></li>
+<li id="f14">Sellfy, «Pricing» (modificada el 2-11-2026): <a href="https://sellfy.com/pricing/" rel="noopener">sellfy.com/pricing</a></li>
+<li id="f15">Stripe España, tarifas (1,5 % + 0,25 € para tarjetas estándar del EEE): <a href="https://stripe.com/es/pricing" rel="noopener">stripe.com/es/pricing</a></li>
+<li id="f16">PayPal España, tarifas de vendedor (2,90 % + 0,35 EUR; actualizada el 4-11-2026): <a href="https://www.paypal.com/es/business/paypal-business-fees" rel="noopener">paypal.com/es/business/paypal-business-fees</a></li>
+<li id="f17">Lemon Squeezy, aviso de cierre en su página de precios: <a href="https://www.lemonsqueezy.com/pricing" rel="noopener">lemonsqueezy.com/pricing</a></li>
+<li id="f18">Agencia Tributaria, «IVA de telecomunicaciones y servicios electrónicos» (dónde tributan y umbral de 10.000 €): <a href="https://sede.agenciatributaria.gob.es/Sede/iva/iva-comercio-electronico/iva-telecomunicaciones-servicios-electronicos.html" rel="noopener">sede.agenciatributaria.gob.es/…/iva-telecomunicaciones-servicios-electronicos.html</a></li>
+<li id="f19">Agencia Tributaria, presentación del modelo 369 (trimestral en el régimen de la Unión): <a href="https://sede.agenciatributaria.gob.es/Sede/iva/iva-comercio-electronico/presentacion-autoliquidaciones-periodicas-modelo-369.html" rel="noopener">sede.agenciatributaria.gob.es/…/presentacion-autoliquidaciones-periodicas-modelo-369.html</a></li>
+<li id="f20">Agencia Tributaria, «DAC 7: Información para los vendedores»: <a href="https://sede.agenciatributaria.gob.es/Sede/todas-gestiones/impuestos-tasas/declaraciones-informativas/modelo-238-decl_____informacion-parte-operadores-plataformas/preguntas-frecuentes/dac-7-informacion-vendedores.html" rel="noopener">sede.agenciatributaria.gob.es/…/dac-7-informacion-vendedores.html</a></li>
+<li id="f21">Agencia Tributaria, censos, NIF y domicilio fiscal (modelo 036): <a href="https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal.html" rel="noopener">sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal.html</a></li>
+</ol>
+</main>
+
+<footer>
+<p>Página sin cookies, sin rastreadores y sin anuncios. Los nombres de las plataformas son marcas de sus dueños y se citan solo para compararlas; esta página no tiene relación con ninguna de ellas.</p>
+<p>Datos del 1 de enero de 2027. Hecha con ayuda de IA y revisada dato a dato contra las fuentes enlazadas.</p>
+</footer>
+
+<script>
+"use strict";
+function calcular(o){
+  var P=o.p,N=o.n,v=o.v/100,fx=o.fx,bruto=P*(1+v);
+  var cobro=o.proc==="paypal"?0.029*bruto+0.35:0.015*bruto+0.25;
+  var r=[];
+  // Etsy
+  var et=0.065*P+0.0088*P+(0.04*bruto+0.30)+0.20*fx+(o.off/100)*Math.min(0.15*P,100*fx);
+  var etFijo=o.la*0.20*fx/4;
+  if(o.ivf){et*=1.21;etFijo*=1.21;}
+  r.push({n:"Etsy",f:et,m:etFijo,iva:"Lo ingresa Etsy"});
+  // itch.io
+  r.push({n:"itch.io",f:(o.it/100)*P+0.029*P+0.30*fx,m:0,iva:"Lo ingresa itch.io (modo «Collected»)"});
+  // Gumroad
+  var gd=0.10*P+0.50*fx+0.029*P+0.30*fx, d=o.disc/100;
+  r.push({n:"Gumroad",f:(1-d)*gd+d*0.30*P,m:0,iva:"Lo ingresa Gumroad"});
+  // Payhip
+  var ph={free:[0.05,0],plus:[0.02,29],pro:[0,99]}[o.ph];
+  r.push({n:"Payhip ("+{free:"Free",plus:"Plus",pro:"Pro"}[o.ph]+")",f:ph[0]*P+cobro,m:ph[1]*fx,iva:"Lo ingresa Payhip"});
+  // Ko-fi
+  r.push({n:"Ko-fi"+(o.kf==="gold"?" (Gold)":""),f:(o.kf==="gold"?0:0.05*P)+cobro,m:o.kf==="gold"?12*fx:0,iva:"Lo ingresas tú",tu:1});
+  // Sellfy
+  r.push({n:"Sellfy (Starter)",f:cobro,m:29*fx,iva:"Lo ingresas tú",tu:1});
+  r.forEach(function(x){x.neto=P-x.f;x.pct=P>0?100*x.neto/P:0;x.mes=N*x.neto-x.m;});
+  r.sort(function(a,b){return b.mes-a.mes||b.neto-a.neto;});
+  return r;
+}
+if(typeof document!=="undefined"){(function(){
+  var ids=["p","n","v","fx","proc","ph","kf","it","la","off","disc","ivf"];
+  var eur=new Intl.NumberFormat("es-ES",{style:"currency",currency:"EUR"});
+  var malos=0;
+  function num(id,def){var e=document.getElementById(id),x=parseFloat(e.value),ok=isFinite(x)&&x>=0;if(ok)e.removeAttribute("aria-invalid");else{e.setAttribute("aria-invalid","true");malos++;}return ok?x:def;}
+  function pinta(){
+    malos=0;
+    var o={p:num("p",5),n:num("n",0),v:Math.min(num("v",21),27),fx:num("fx",0.9)||0.9,proc:document.getElementById("proc").value,ph:document.getElementById("ph").value,kf:document.getElementById("kf").value,it:Math.min(num("it",10),100),la:num("la",0),off:Math.min(num("off",0),100),disc:Math.min(num("disc",0),100),ivf:document.getElementById("ivf").checked};
+    var r=calcular(o),tb=document.querySelector("#res tbody");tb.textContent="";
+    r.forEach(function(x){
+      var tr=document.createElement("tr");
+      function td(t,c){var e=document.createElement("td");e.textContent=t;if(c)e.className=c;tr.appendChild(e);return e;}
+      td(x.n).style.fontWeight="600";
+      td(eur.format(x.neto),"n"+(x.neto<0?" neg":""));
+      td(x.pct.toFixed(0)+" %","n"+(x.neto<0?" neg":""));
+      td(x.m?eur.format(x.m):"—","n");
+      td(eur.format(x.mes),"n"+(x.mes<0?" neg":""));
+      var b=td("");var bar=document.createElement("div");bar.className="barra";var i=document.createElement("i");i.style.width=Math.max(0,Math.min(100,x.pct)).toFixed(0)+"%";bar.appendChild(i);b.appendChild(bar);
+      var iv=td("");var s=document.createElement("span");s.className="tag"+(x.tu?" t2":"");s.textContent=x.iva;iv.appendChild(s);
+      tb.appendChild(tr);
+    });
+    var anual=o.p*o.n*12/o.fx, nota="Con "+eur.format(o.p)+" de precio y "+o.n+" ventas al mes. El comprador paga "+eur.format(o.p*(1+o.v/100))+" con el IVA.";
+    if(anual>10000)nota+=" Ojo: con ese volumen superas los 10.000 $ al año del plan Starter de Sellfy; te tocaría un plan más caro.";
+    if(o.n===0)nota+=" Con cero ventas solo cuentan las cuotas fijas: por eso las opciones sin cuota salen arriba.";
+    if(malos)nota="Hay "+(malos===1?"un campo vacío o no válido (marcado en rojo): en su lugar se usa":"campos vacíos o no válidos (marcados en rojo): en su lugar se usan")+" el valor por defecto. "+nota;
+    document.getElementById("nota-res").textContent=nota;
+  }
+  ids.forEach(function(id){var e=document.getElementById(id);e.addEventListener("input",pinta);e.addEventListener("change",pinta);});
+  pinta();
+})();}
+if(typeof module!=="undefined")module.exports={calcular:calcular};
+</script>
+</body>
+</html>
