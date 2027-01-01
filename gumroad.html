@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vender en Gumroad desde España: comisiones, IVA y cómo cobrar (2027)</title>
+<meta name="description" content="Lo que se queda Gumroad de cada venta si vendes desde España: 10 % + 0,50 $, el cobro con tarjeta, el 30 % de Discover y el ajuste del IVA que viene activado y te baja lo que ganas. Calculadora en euros, mínimo de 90 € para cobrar y calendario de pagos. Comprobado el 1 de enero de 2027.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://resck0.github.io/vender-digital/gumroad.html">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#5d5d57;--line:#dcd9d0;--card:#fff;--acc:#0b5d4b;--acc2:#e7f2ee;--warn:#8a4b00;--warnbg:#fff4e0;--bar:#0b5d4b}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#eceae4;--mut:#a9a79f;--line:#3a3935;--card:#1f1f1d;--acc:#6fd0b6;--acc2:#1d2b27;--warn:#ffc46b;--warnbg:#2e2412;--bar:#6fd0b6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,header,footer{max-width:960px;margin:0 auto;padding:0 18px}
+header{padding-top:28px}
+h1{font-size:1.9rem;line-height:1.2;margin:.2em 0 .4em}
+h2{font-size:1.35rem;margin:2em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;margin:1.3em 0 .3em}
+p{margin:.6em 0}
+a{color:var(--acc)}
+small,.mut{color:var(--mut)}
+.aviso{background:var(--warnbg);color:var(--fg);border-left:4px solid var(--warn);padding:10px 14px;margin:14px 0;border-radius:4px;font-size:.95rem}
+.aviso strong{color:var(--warn)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 16px}
+label{display:block;font-size:.9rem;font-weight:600}
+label span{display:block;font-weight:400;color:var(--mut);font-size:.82rem}
+input[type=number],select{width:100%;margin-top:4px;padding:8px;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px}
+.chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:.9rem}
+.chk input{margin-top:5px}
+details{margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+th{font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;color:var(--mut)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.barra{height:8px;background:var(--acc2);border-radius:4px;min-width:90px}
+.barra i{display:block;height:8px;background:var(--bar);border-radius:4px}
+.neg{color:#b3261e}
+@media (prefers-color-scheme:dark){.neg{color:#ff8a80}}
+.tag{display:inline-block;font-size:.75rem;padding:1px 7px;border-radius:10px;background:var(--acc2);color:var(--acc);white-space:nowrap}
+.tag.t2{background:var(--warnbg);color:var(--warn)}
+sup a{text-decoration:none;font-size:.75rem}
+#res td:first-child,#res th:first-child{position:sticky;left:0;background:var(--bg);z-index:1}
+input[aria-invalid=true]{border-color:#b3261e;outline:2px solid #b3261e}
+@media (max-width:640px){
+#tar thead{display:none}
+#tar,#tar tbody{display:block}
+#tar tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0}
+#tar td{display:block;border:0;padding:3px 0;white-space:normal}
+#tar td:first-child{font-size:1.05rem;padding-bottom:6px}
+#tar td:nth-child(n+2)::before{display:block;color:var(--mut);font-size:.85rem}
+#tar td:nth-child(2)::before{content:"Cuánto"}
+#tar td:nth-child(3)::before{content:"Sobre qué se calcula"}
+#tar td:nth-child(4)::before{content:"Cuándo"}
+#tar td[colspan]::before{content:none}
+#res thead{display:none}
+#res,#res tbody{display:block}
+#res tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0}
+#res td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right;white-space:normal;position:static;background:none}
+#res td::before{content:attr(data-l);color:var(--mut);text-align:left;font-size:.85rem}
+#res td:first-child{font-size:1.05rem;padding-bottom:6px;justify-content:flex-start;position:static;background:none}
+#res td:first-child::before{content:none}
+#res td.mes{font-weight:700;font-size:1.05rem}
+#res td.b{display:none}
+#res .tag{white-space:normal}
+}
+ol.fuentes li{margin:.35em 0;font-size:.9rem;word-break:break-word}
+footer{padding:30px 18px 50px;color:var(--mut);font-size:.88rem}
+
+.out{display:grid;grid-template-columns:1fr auto;gap:6px 16px;font-variant-numeric:tabular-nums}
+.out dt{color:var(--mut)}
+.out dd{margin:0;text-align:right;font-weight:600}
+.out .tot{font-size:1.15rem;color:var(--acc)}
+#cob th{white-space:nowrap;width:1%;text-transform:none;font-size:.92rem;color:var(--fg)}
+@media (max-width:640px){#cob th,#cob td{display:block;border:0;padding:2px 0}#cob th{padding-top:10px}#cob tr{border-bottom:1px solid var(--line);display:block;padding-bottom:8px}#ej{font-size:.8rem}#ej th,#ej td{padding:6px 4px;white-space:normal}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="./">← Comparador de seis plataformas</a> · datos comprobados el <time datetime="2027-01-01">1 de enero de 2027</time></p>
+<h1>Vender en Gumroad desde España: comisiones, IVA y cómo cobrar</h1>
+<p>Gumroad no tiene cuota mensual y se ocupa del IVA de tus ventas. A cambio se queda <strong>un 10 % más 0,50 $ por venta</strong>, aparte del cobro con tarjeta, y trae activado un ajuste que casi nadie mira: <strong>el IVA sale de tu precio</strong>. Con un producto de 5 € eso es la diferencia entre que te queden 3,64 € o 2,88 €. Aquí tienes cada cifra con su fuente, una calculadora en euros y cómo y cuándo se cobra desde España.</p>
+<div class="aviso">
+<strong>Quién hay detrás y cómo se ha hecho.</strong> Esta página la lleva un particular de Valencia que vende descargas digitales en Etsy y en itch.io. <strong>No hemos vendido en Gumroad:</strong> todo lo que lees sale de sus páginas oficiales, no de nuestra experiencia. Se ha recogido y redactado <strong>con ayuda de una inteligencia artificial</strong> (Claude), comprobando cada cifra en su fuente.<br>
+<strong>Afiliación.</strong> En esta página <strong>no hay ningún enlace de afiliado</strong> y Gumroad no nos paga nada.<br>
+<strong>No es asesoramiento fiscal.</strong> Para tu caso concreto, consulta a un asesor o a la Agencia Tributaria.
+</div>
+</header>
+
+<main>
+<h2 id="tarifas">Todas las tarifas, con su base</h2>
+<div class="tw"><table id="tar">
+<thead><tr><th>Tarifa</th><th>Cuánto</th><th>Sobre qué se calcula</th><th>Cuándo</th></tr></thead>
+<tbody>
+<tr><td><strong>Cuota mensual</strong></td><td>No hay</td><td>—</td><td>Gumroad solo cobra cuando vendes.<sup><a href="#f1">1</a> <a href="#f2">2</a></sup></td></tr>
+<tr><td><strong>Comisión de Gumroad</strong></td><td>10 % + 0,50 $</td><td>Tu precio. Si el IVA va incluido en el precio, lo que queda después de quitarlo</td><td>En cada venta directa: desde tu perfil o con tu enlace.<sup><a href="#f1">1</a> <a href="#f2">2</a></sup></td></tr>
+<tr><td><strong>Cobro con tarjeta</strong></td><td>2,9 % + 0,30 $</td><td>La misma base (ver la comprobación de abajo)</td><td>En cada venta directa pagada con tarjeta. Si el comprador paga con PayPal, Gumroad dice «comisiones de PayPal» y no da la cifra.<sup><a href="#f2">2</a></sup></td></tr>
+<tr><td><strong>Venta por Discover</strong></td><td>30 % fijo</td><td>Tu precio; si el IVA va incluido, el precio sin IVA (supuesto nuestro)</td><td>Cuando un cliente nuevo te encuentra en el mercado de Gumroad. Ya incluye el cobro; sustituye a las dos anteriores.<sup><a href="#f1">1</a> <a href="#f2">2</a></sup></td></tr>
+<tr><td><strong>IVA de la venta</strong></td><td>El del país del comprador</td><td>—</td><td>Lo cobra y lo ingresa Gumroad. Tú eliges si va dentro de tu precio o encima.<sup><a href="#f3">3</a> <a href="#f4">4</a></sup></td></tr>
+<tr><td><strong>Cobrar en tu banco</strong></td><td>Gumroad no indica comisión</td><td>—</td><td>España cobra en euros, en cuenta bancaria. El 2 % de comisión es solo para los cobros por PayPal, que Gumroad usa en los países donde no paga a bancos.<sup><a href="#f5">5</a></sup></td></tr>
+<tr><td><strong>Descuento por volumen</strong></td><td>5 % + 0,50 $</td><td>Ventas directas nuevas</td><td>Solo desde que pasas de 20.000 $ vendidos en un mes natural, y hasta fin de mes.<sup><a href="#f2">2</a></sup></td></tr>
+<tr><td><strong>Reembolsos</strong></td><td colspan="3">Gumroad te devuelve su comisión de la parte reembolsada; la del cobro con tarjeta no se recupera.<sup><a href="#f2">2</a></sup></td></tr>
+</tbody></table></div>
+
+<div class="aviso"><strong>El ajuste que te baja lo que ganas.</strong> En «Checkout form settings» hay una opción, «Include tax in my prices». <strong>Viene activada en las cuentas nuevas.</strong> Con ella el comprador de fuera de EE. UU. y Canadá paga exactamente el precio que pones y el IVA sale de ahí. Desactivada, el IVA se suma encima y el comprador paga más. Gumroad da este ejemplo: un producto de 10 $ vendido a un comprador del Reino Unido (IVA del 20 %) te deja <strong>6,46 $ con la opción activada y 7,91 $ desactivada</strong>.<sup><a href="#f3">3</a></sup> Nuestra calculadora reproduce las dos cifras.</div>
+
+<h2 id="calculadora">Calculadora: lo que te queda en Gumroad</h2>
+<p>Nada de lo que escribes sale de tu navegador.</p>
+<div class="card">
+<div class="grid">
+<label>Precio que pones (€)
+<input type="number" id="p" value="5" min="0" step="0.5"></label>
+<label>IVA del comprador (%)
+<span>21 si compra desde España. 0 si está en EE. UU.</span>
+<input type="number" id="v" value="21" min="0" max="27" step="1"></label>
+<label>Ventas al mes
+<input type="number" id="n" value="20" min="0" step="1"></label>
+<label>Ventas que llegan por Discover (%)
+<span>0 si todas vienen de tu enlace.</span>
+<input type="number" id="d" value="0" min="0" max="100" step="5"></label>
+<label>Cambio: 1 dólar = … euros
+<span>Valor de ejemplo, no es un dato: pon el de hoy.</span>
+<input type="number" id="fx" value="0.90" min="0.5" max="1.5" step="0.01"></label>
+<label class="chk"><input type="checkbox" id="inc" checked><span style="color:var(--fg);font-size:.9rem">IVA incluido en mi precio («Include tax in my prices», activado en cuentas nuevas).</span></label>
+</div>
+<dl class="out" id="out" aria-live="polite" style="margin-top:16px"></dl>
+<p class="mut" id="nota"></p>
+</div>
+
+<h3>La cuenta al revés: ¿qué precio pongo?</h3>
+<div class="card">
+<div class="grid">
+<label>Quiero que me queden (€) por venta directa
+<input type="number" id="q" value="4" min="0" step="0.5"></label>
+</div>
+<p id="rev" aria-live="polite" style="font-size:1.1rem;margin-bottom:0"></p>
+</div>
+
+<div class="aviso"><strong>Qué NO incluye.</strong> Tus impuestos, los reembolsos, el coste de que Stripe cambie los dólares a euros al pagarte (Gumroad no da la cifra) y la parte que se lleve un afiliado si los usas. Supone que el comprador paga con tarjeta.</div>
+
+<h2 id="ejemplos">Ejemplos: lo que te queda por venta</h2>
+<p class="mut">Comprador en España (21 %), pago con tarjeta y el dólar a 0,90 € (valor de ejemplo).</p>
+<div class="tw"><table id="ej">
+<thead><tr><th class="n">Precio</th><th class="n">Directa, IVA incluido</th><th class="n">Directa, IVA encima</th><th class="n">Por Discover, IVA incluido</th></tr></thead>
+<tbody></tbody></table></div>
+<p>Dos cosas se ven en la tabla. La parte fija (0,50 $ + 0,30 $ por venta) se come los precios bajos: con el IVA incluido, por debajo de 3 € queda menos de la mitad. Y en los precios bajos <strong>una venta por Discover deja más que una directa</strong>, porque el 30 % no lleva parte fija; a partir de unos 5 € es al revés.</p>
+
+<h2 id="iva">El IVA, en claro</h2>
+<p><strong>Lo ingresa Gumroad.</strong> Desde el 1 de enero de 2025 Gumroad es el vendedor oficial («merchant of record») de todas las ventas: cobra el IVA y lo remite a cada país, sin formularios por tu parte.<sup><a href="#f1">1</a> <a href="#f3">3</a> <a href="#f4">4</a></sup> Para un vendedor pequeño en España esa es su mayor ventaja frente a las plataformas donde el IVA de cada país europeo es trámite tuyo.</p>
+<p><strong>Tú decides quién lo nota.</strong> Con el IVA incluido, el comprador ve un precio redondo y tú ganas menos. Con el IVA encima, ganas lo mismo venda donde venda y el comprador ve subir el precio al pagar. Gumroad recomienda incluirlo; la decisión es tuya y vale para todos tus productos.<sup><a href="#f3">3</a></sup></p>
+<p><strong>Libros electrónicos.</strong> En el editor del producto hay una casilla para marcarlo como publicación electrónica a efectos de IVA, con el tipo reducido que tenga cada país. Si llevas el IVA incluido, eso es más dinero para ti. Gumroad avisa: si dudas de que tu producto cuente como tal, pregunta a un asesor.<sup><a href="#f4">4</a></sup></p>
+<p><strong>Productos físicos.</strong> Es el único caso en que Gumroad no cobra el IVA al pagar: en envíos a países de la UE. Si envías de un país de la UE a otro, Gumroad dice que la obligación depende de tu registro y de las normas de tu país.<sup><a href="#f3">3</a> <a href="#f4">4</a></sup> Esta página trata de descargas.</p>
+<p><strong>Lo que sigue siendo tuyo.</strong> Que Gumroad ingrese el IVA no te quita de declarar lo que ganas. Eso es de asesor y no lo resolvemos aquí.</p>
+
+<h2 id="cobrar">Cómo y cuándo se cobra desde España</h2>
+<div class="tw"><table id="cob">
+<tbody>
+<tr><th>Dónde</th><td>En tu cuenta bancaria, en euros. Gumroad solo paga a una cuenta del país y en su moneda; no paga con Payoneer, Wise ni transferencia internacional.<sup><a href="#f5">5</a></sup></td></tr>
+<tr><th>Mínimo</th><td><strong>90 €</strong> de saldo para España, según la tabla por países. Gumroad avisa de que los mínimos locales se activan por fases: hasta entonces rige el general de 100 $. El exacto sale en tus ajustes de pago.<sup><a href="#f5">5</a></sup></td></tr>
+<tr><th>Cada cuánto</th><td>Semanal, mensual o trimestral, a tu elección. Los pagos a cuentas en euros salen los <strong>miércoles</strong> e incluyen las ventas hasta el viernes anterior.<sup><a href="#f5">5</a></sup></td></tr>
+<tr><th>Espera</th><td>Cada venta pasa al menos 7 días en tu saldo antes de poder cobrarse. Luego la transferencia tarda de 2 a 7 días hábiles.<sup><a href="#f5">5</a></sup></td></tr>
+<tr><th>Moneda</th><td>Gumroad procesa en dólares o en la moneda del comprador. Si pones el precio en euros, calcula su valor en dólares en el momento de la venta, y Stripe lo cambia a euros al pagarte: el tipo puede moverse entre un día y otro.<sup><a href="#f5">5</a> <a href="#f6">6</a></sup></td></tr>
+<tr><th>Qué te piden</th><td>Un documento de identidad con foto y una prueba de que resides en el país. Sin método de cobro configurado no puedes publicar un producto.<sup><a href="#f5">5</a></sup></td></tr>
+<tr><th>Revisión</th><td>La primera vez, Gumroad revisa la cuenta: de 1 a 3 semanas, normalmente tras 3 o 4 ventas y más de 100 $ de saldo.<sup><a href="#f5">5</a></sup></td></tr>
+</tbody></table></div>
+<div class="aviso"><strong>No te compres a ti mismo para probar.</strong> Gumroad dice que los procesadores de pago lo tratan como fraude y que puede acabar en suspensión o cierre de la cuenta. Para probar hay una función de compra de prueba.<sup><a href="#f5">5</a></sup></div>
+
+<h2 id="discover">Discover: el mercado de Gumroad</h2>
+<p>Discover recomienda tus productos a gente que no te conoce. Cuando un cliente nuevo compra por ahí, Gumroad se queda el 30 %.<sup><a href="#f1">1</a></sup> No entras desde el primer día. Gumroad pide tener los datos de cobro rellenos, llegar a <strong>100 $ de saldo</strong> con ventas reales (lo ganado después de comisiones, no lo facturado) y pasar una revisión que tarda unas tres semanas de media. Después cada producto necesita al menos una venta, una categoría y las valoraciones activadas.<sup><a href="#f7">7</a></sup></p>
+<p>Dos detalles: Discover viene activado en todos tus productos (se quita borrando la categoría del producto), y los productos que salen en Discover entran automáticamente en el programa de afiliados de Gumroad, del que te puedes dar de baja.<sup><a href="#f7">7</a></sup> Con afiliados, las comisiones de la venta se reparten entre el afiliado y tú en proporción a su porcentaje.<sup><a href="#f2">2</a></sup></p>
+
+<h2 id="consejos">Cuatro cosas prácticas</h2>
+<ul>
+<li><strong>Mira el ajuste del IVA el primer día.</strong> Decide a sabiendas si va dentro o encima, y pon los precios según eso.</li>
+<li><strong>No vendas suelto lo muy barato.</strong> Con 0,50 $ + 0,30 $ fijos por venta, un producto de 2 € te deja alrededor de 1 € o menos. Los lotes salen a cuenta.</li>
+<li><strong>Calcula cuánto tardarás en cobrar.</strong> Con un mínimo de 90 € y pocas ventas de poco importe, el primer pago puede tardar meses. La calculadora te lo dice.</li>
+<li><strong>No cuentes con Discover al empezar.</strong> Hasta pasar los 100 $ y la revisión, todas tus ventas las traes tú.</li>
+</ul>
+
+<h2 id="comprobado">Qué está comprobado y qué no</h2>
+<ul>
+<li><strong>Comprobado el 1-1-2027 en las páginas oficiales de Gumroad:</strong> todas las tarifas de la tabla, el ajuste del IVA y su ejemplo, y los datos de cobro para España.</li>
+<li><strong>Comprobado por cálculo:</strong> la calculadora da 6,46 $ y 7,91 $ en el ejemplo de Gumroad (10 $, IVA del 20 %). De ahí sale que la comisión y el cobro con tarjeta se calculan sobre el precio sin IVA.</li>
+<li><strong>Supuestos nuestros:</strong> que el 30 % de Discover, con el IVA incluido, se calcula también sobre el precio sin IVA (el ejemplo de Gumroad solo cubre la venta directa); el cambio dólar-euro.</li>
+<li><strong>Sin comprobar:</strong> nada de esto contra una venta real, porque no hemos vendido en Gumroad; lo que cuesta el cambio de dólares a euros al cobrar; la comisión cuando el comprador paga con PayPal; si el mínimo de 90 € está ya activo para cuentas nuevas de España.</li>
+</ul>
+
+<h2 id="fuentes">Fuentes</h2>
+<p class="mut">Todas consultadas el 1 de enero de 2027. Están en inglés.</p>
+<ol class="fuentes">
+<li id="f1">Gumroad, «Pricing»: <a href="https://gumroad.com/pricing" rel="noopener">gumroad.com/pricing</a></li>
+<li id="f2">Gumroad, «Gumroad's fees»: <a href="https://gumroad.com/help/article/66-gumroads-fees" rel="noopener">gumroad.com/help/article/66-gumroads-fees</a></li>
+<li id="f3">Gumroad, «Sales tax on Gumroad»: <a href="https://gumroad.com/help/article/121-sales-tax-on-gumroad" rel="noopener">gumroad.com/help/article/121-sales-tax-on-gumroad</a></li>
+<li id="f4">Gumroad, «EU &amp; UK VAT on Gumroad»: <a href="https://gumroad.com/help/article/10-dealing-with-vat" rel="noopener">gumroad.com/help/article/10-dealing-with-vat</a></li>
+<li id="f5">Gumroad, «Getting paid by Gumroad»: <a href="https://gumroad.com/help/article/13-getting-paid" rel="noopener">gumroad.com/help/article/13-getting-paid</a></li>
+<li id="f6">Gumroad, «What currency does Gumroad use?»: <a href="https://gumroad.com/help/article/46-what-currency-does-gumroad-use" rel="noopener">gumroad.com/help/article/46-what-currency-does-gumroad-use</a></li>
+<li id="f7">Gumroad, «Gumroad Discover»: <a href="https://gumroad.com/help/article/79-gumroad-discover" rel="noopener">gumroad.com/help/article/79-gumroad-discover</a></li>
+</ol>
+<p>¿Dudas entre Gumroad y otra plataforma? Compara lo que te queda en seis de ellas en <a href="./">la calculadora general</a>. También tienes el detalle de <a href="etsy.html">Etsy</a> y de <a href="itch.html">itch.io</a>.</p>
+</main>
+
+<footer>
+<p>Página sin cookies, sin rastreadores y sin anuncios. Gumroad es una marca de su dueño y se cita solo para explicarla; esta página no tiene relación con Gumroad.</p>
+<p>Datos del 1 de enero de 2027. Hecha con ayuda de IA y revisada dato a dato contra las fuentes enlazadas.</p>
+<p>Del mismo autor: <a href="https://resck0.github.io/sale-a-cuenta/">Sale a cuenta</a>, calculadoras gratis para poner precios.</p>
+</footer>
+
+<script>
+"use strict";
+// o: p precio, v IVA comprador %, inc (IVA incluido en el precio), d % ventas por Discover, fx dólar->euro, n ventas/mes
+function gumroad(o){
+  var v=o.v/100, net=o.inc?o.p/(1+v):o.p, iva=net*v, paga=net+iva, sh=o.d/100;
+  var com=net>0?0.10*net+0.50*o.fx:0, tar=net>0?0.029*net+0.30*o.fx:0;
+  var bruto=net-com-tar, dir=Math.max(0,bruto), dis=0.70*net;
+  var media=(1-sh)*dir+sh*dis;
+  return {net:net,iva:iva,paga:paga,com:com,tar:tar,dir:dir,dis:dis,media:media,bajo:bruto<0,pct:o.p>0?100*media/o.p:0,mes:o.n*media};
+}
+function precioPara(q,o){
+  var net=(q+0.80*o.fx)/0.871;
+  return o.inc?net*(1+o.v/100):net;
+}
+if(typeof module!=="undefined"){module.exports={gumroad:gumroad,precioPara:precioPara};}
+else(function(){
+  var eur=new Intl.NumberFormat("es-ES",{style:"currency",currency:"EUR"}),malos=0;
+  function g(id){return document.getElementById(id);}
+  function num(id,def,max,min){var e=g(id),x=parseFloat(e.value),ok=isFinite(x)&&x>=(min||0)&&(max===undefined||x<=max);if(ok)e.removeAttribute("aria-invalid");else{e.setAttribute("aria-invalid","true");malos++;}return ok?x:def;}
+  function pinta(){
+    malos=0;
+    var o={p:num("p",5),v:num("v",21,27),n:num("n",0),d:num("d",0,100),fx:num("fx",0.9,1.5,0.5),inc:g("inc").checked};
+    var q=num("q",4);
+    var x=gumroad(o),dl=g("out");dl.textContent="";
+    function fila(a,b,c){var dt=document.createElement("dt");dt.textContent=a;var dd=document.createElement("dd");dd.textContent=b;if(c)dd.className=c;dl.appendChild(dt);dl.appendChild(dd);}
+    fila("El comprador paga",eur.format(x.paga));
+    fila("IVA que cobra e ingresa Gumroad","− "+eur.format(x.iva));
+    fila("Comisión de Gumroad (10 % + 0,50 $)","− "+eur.format(x.com));
+    fila("Cobro con tarjeta (2,9 % + 0,30 $)","− "+eur.format(x.tar));
+    fila("Te queda por venta directa",eur.format(x.dir)+(o.d>0?"":" ("+Math.round(x.pct)+" %)"),o.d>0?"":"tot");
+    if(o.d>0){fila("Te queda por venta de Discover (30 %)",eur.format(x.dis));fila("Media por venta",eur.format(x.media)+" ("+Math.round(x.pct)+" %)","tot");}
+    fila("Te queda al mes",eur.format(x.mes),"tot");
+    var t="";
+    if(x.media>0){var nv=Math.ceil(90/x.media-1e-9);t="Para llegar al mínimo de 90 € necesitas "+nv+" ventas"+(o.n>0?": a este ritmo, unos "+Math.ceil(nv/o.n-1e-9)+(Math.ceil(nv/o.n-1e-9)===1?" mes":" meses")+" hasta el primer cobro.":".");}
+    if(x.bajo)t="Con ese precio las comisiones fijas superan lo que cobras: en venta directa no te queda nada. "+t;
+    if(malos)t="Hay campos vacíos o fuera de rango (marcados en rojo): en su lugar se usa el valor por defecto. "+t;
+    g("nota").textContent=t;
+    var pr=precioPara(q,o),chk=gumroad({p:pr,v:o.v,inc:o.inc,d:0,fx:o.fx,n:0});
+    g("rev").textContent="Pon el precio a "+eur.format(pr)+" y te quedarán "+eur.format(chk.dir)+" por venta directa"+(o.inc?" (IVA incluido en ese precio).":" (el comprador pagará "+eur.format(chk.paga)+" con el IVA).");
+  }
+  var tb=g("ej").tBodies[0];
+  [2,3,5,10,20].forEach(function(p){
+    var a=gumroad({p:p,v:21,inc:true,d:0,fx:0.9,n:0}),b=gumroad({p:p,v:21,inc:false,d:0,fx:0.9,n:0});
+    var tr=document.createElement("tr");
+    [eur.format(p),eur.format(a.dir)+" ("+Math.round(100*a.dir/p)+" %)",eur.format(b.dir)+" ("+Math.round(100*b.dir/p)+" %)",eur.format(a.dis)+" ("+Math.round(100*a.dis/p)+" %)"].forEach(function(s){var td=document.createElement("td");td.className="n";td.textContent=s;tr.appendChild(td);});
+    tb.appendChild(tr);
+  });
+  ["p","v","n","d","fx","inc","q"].forEach(function(id){g(id).addEventListener("input",pinta);g(id).addEventListener("change",pinta);});
+  pinta();
+})();
+</script>
+</body>
+</html>
