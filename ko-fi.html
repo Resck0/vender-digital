@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vender en Ko-fi desde España: comisiones, IVA y cómo cobrar (2027)</title>
+<meta name="description" content="Lo que cuesta vender en Ko-fi desde España: el 5 % de la tienda, el 5 % que las cuentas nuevas pagan también en las propinas si no lo quitan, lo que cobran Stripe y PayPal, y el IVA, que en Ko-fi ingresas tú. Calculadora en euros. Comprobado el 1 de enero de 2027.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://resck0.github.io/vender-digital/ko-fi.html">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#5d5d57;--line:#dcd9d0;--card:#fff;--acc:#0b5d4b;--acc2:#e7f2ee;--warn:#8a4b00;--warnbg:#fff4e0;--bar:#0b5d4b}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#eceae4;--mut:#a9a79f;--line:#3a3935;--card:#1f1f1d;--acc:#6fd0b6;--acc2:#1d2b27;--warn:#ffc46b;--warnbg:#2e2412;--bar:#6fd0b6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,header,footer{max-width:960px;margin:0 auto;padding:0 18px}
+header{padding-top:28px}
+h1{font-size:1.9rem;line-height:1.2;margin:.2em 0 .4em}
+h2{font-size:1.35rem;margin:2em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;margin:1.3em 0 .3em}
+p{margin:.6em 0}
+a{color:var(--acc)}
+small,.mut{color:var(--mut)}
+.aviso{background:var(--warnbg);color:var(--fg);border-left:4px solid var(--warn);padding:10px 14px;margin:14px 0;border-radius:4px;font-size:.95rem}
+.aviso strong{color:var(--warn)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 16px}
+label{display:block;font-size:.9rem;font-weight:600}
+label span{display:block;font-weight:400;color:var(--mut);font-size:.82rem}
+input[type=number],select{width:100%;margin-top:4px;padding:8px;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px}
+.chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:.9rem}
+.chk input{margin-top:5px}
+details{margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+th{font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;color:var(--mut)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.barra{height:8px;background:var(--acc2);border-radius:4px;min-width:90px}
+.barra i{display:block;height:8px;background:var(--bar);border-radius:4px}
+.neg{color:#b3261e}
+@media (prefers-color-scheme:dark){.neg{color:#ff8a80}}
+.tag{display:inline-block;font-size:.75rem;padding:1px 7px;border-radius:10px;background:var(--acc2);color:var(--acc);white-space:nowrap}
+.tag.t2{background:var(--warnbg);color:var(--warn)}
+sup a{text-decoration:none;font-size:.75rem}
+#res td:first-child,#res th:first-child{position:sticky;left:0;background:var(--bg);z-index:1}
+input[aria-invalid=true]{border-color:#b3261e;outline:2px solid #b3261e}
+@media (max-width:640px){
+#tar thead{display:none}
+#tar,#tar tbody{display:block}
+#tar tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0}
+#tar td{display:block;border:0;padding:3px 0;white-space:normal}
+#tar td:first-child{font-size:1.05rem;padding-bottom:6px}
+#tar td:nth-child(n+2)::before{display:block;color:var(--mut);font-size:.85rem}
+#tar td:nth-child(2)::before{content:"Ko-fi Free"}
+#tar td:nth-child(3)::before{content:"Standard (cuentas nuevas)"}
+#tar td:nth-child(4)::before{content:"Gold (12 $ al mes)"}
+#tar td[colspan]::before{content:none}
+#res thead{display:none}
+#res,#res tbody{display:block}
+#res tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0}
+#res td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right;white-space:normal;position:static;background:none}
+#res td::before{content:attr(data-l);color:var(--mut);text-align:left;font-size:.85rem}
+#res td:first-child{font-size:1.05rem;padding-bottom:6px;justify-content:flex-start;position:static;background:none}
+#res td:first-child::before{content:none}
+#res td.mes{font-weight:700;font-size:1.05rem}
+#res td.b{display:none}
+#res .tag{white-space:normal}
+}
+ol.fuentes li{margin:.35em 0;font-size:.9rem;word-break:break-word}
+footer{padding:30px 18px 50px;color:var(--mut);font-size:.88rem}
+
+.out{display:grid;grid-template-columns:1fr auto;gap:6px 16px;font-variant-numeric:tabular-nums}
+.out dt{color:var(--mut)}
+.out dd{margin:0;text-align:right;font-weight:600}
+.out .tot{font-size:1.15rem;color:var(--acc)}
+#cob th{white-space:nowrap;width:1%;text-transform:none;font-size:.92rem;color:var(--fg)}
+@media (max-width:640px){#cob th,#cob td{display:block;border:0;padding:2px 0}#cob th{padding-top:10px}#cob tr{border-bottom:1px solid var(--line);display:block;padding-bottom:8px}#ej{font-size:.8rem}#ej th,#ej td{padding:6px 4px;white-space:normal}}
+</style>
+</head>
+<body>
+<header>
+<p class="mut"><a href="./">← Comparador de seis plataformas</a> · datos comprobados el <time datetime="2027-01-01">1 de enero de 2027</time></p>
+<h1>Vender en Ko-fi desde España: comisiones, IVA y cómo cobrar</h1>
+<p>Ko-fi es lo más sencillo para empezar: no tiene cuota, el dinero te llega al momento a tu propio Stripe o PayPal y no hay mínimo para cobrar. Tiene dos letras pequeñas. Una: las cuentas nuevas pagan <strong>un 5 % también en las propinas</strong>, salvo que lo quites. La otra pesa más: <strong>Ko-fi no cobra ni ingresa el IVA; eso es cosa tuya</strong>. Aquí tienes cada cifra con su fuente y una calculadora en euros.</p>
+<div class="aviso">
+<strong>Quién hay detrás y cómo se ha hecho.</strong> Esta página la lleva un particular de Valencia que vende descargas digitales en Etsy y en itch.io. <strong>No hemos vendido en Ko-fi:</strong> todo lo que lees sale de sus páginas oficiales y de las de Stripe, PayPal y la Agencia Tributaria, no de nuestra experiencia. Se ha recogido y redactado <strong>con ayuda de una inteligencia artificial</strong> (Claude), comprobando cada cifra en su fuente.<br>
+<strong>Afiliación.</strong> En esta página <strong>no hay ningún enlace de afiliado</strong> y Ko-fi no nos paga nada.<br>
+<strong>No es asesoramiento fiscal.</strong> Para tu caso concreto, consulta a un asesor o a la Agencia Tributaria.
+</div>
+</header>
+
+<main>
+<h2 id="tarifas">Lo que se queda Ko-fi</h2>
+<p>No hay cuota mensual en ninguno de los dos modos gratuitos. Lo que cambia es a qué se aplica el 5 %.<sup><a href="#f1">1</a> <a href="#f2">2</a></sup></p>
+<div class="tw"><table id="tar">
+<thead><tr><th>Tipo de ingreso</th><th>Ko-fi Free</th><th>Standard (cuentas nuevas)</th><th>Gold (12 $ al mes)</th></tr></thead>
+<tbody>
+<tr><td><strong>Ventas de la tienda</strong></td><td>5 %</td><td>5 %</td><td>0 %</td></tr>
+<tr><td><strong>Membresías y propinas mensuales</strong></td><td>5 %</td><td>5 %</td><td>0 %</td></tr>
+<tr><td><strong>Encargos</strong></td><td>5 %</td><td>5 %</td><td>0 %</td></tr>
+<tr><td><strong>Propinas de una vez y metas</strong></td><td>0 %</td><td>5 %</td><td>0 %</td></tr>
+<tr><td><strong>Funciones extra</strong> (contenido solo para mecenas, programar publicaciones, colores, más espacio en la tienda…)</td><td>No</td><td>Sí</td><td>Sí</td></tr>
+</tbody></table></div>
+<p class="mut">Además de esto, en todos los casos, Stripe o PayPal cobran su comisión por el pago (abajo).</p>
+
+<div class="aviso"><strong>Si solo quieres propinas, quita el modo Standard.</strong> Toda cuenta nueva empieza en Standard, con el 5 % en todo, propinas incluidas. Se quita en Ajustes &gt; Pago («Settings &gt; Payment»), en la tarjeta «Ko-fi Standard», eligiendo «Prefer 0% on tips». Pasas a Ko-fi Free: las propinas de una vez dejan de pagar comisión y pierdes las funciones extra. En tienda, membresías y encargos el 5 % se paga igual en los dos modos.<sup><a href="#f3">3</a></sup></div>
+
+<h3>¿Y Ko-fi Gold?</h3>
+<p>Ko-fi dice en su propia página que «ya no necesitas Ko-fi Gold», pero sigue existiendo: 12 $ al mes a cambio de un 0 % en todos los tipos de pago.<sup><a href="#f1">1</a> <a href="#f4">4</a></sup> Sale a cuenta cuando el 5 % de lo que vendes al mes supera esos 12 $: con el dólar a 0,90 €, a partir de unos <strong>216 € de ventas al mes</strong>. Dos avisos de Ko-fi: entrar en Gold no quita el 5 % por sí solo si tienes activado el interruptor «Contributor», y las membresías cobradas por Stripe que ya tenías antes siguen pagando el 5 %.<sup><a href="#f2">2</a> <a href="#f3">3</a></sup></p>
+
+<h2 id="cobro">Lo que se quedan Stripe y PayPal</h2>
+<p>Ko-fi no procesa pagos: el comprador te paga directamente a tu cuenta de Stripe, de PayPal o de las dos.<sup><a href="#f5">5</a></sup> Ko-fi habla de «alrededor del 3 % + 0,30 $», pero eso depende del país.<sup><a href="#f2">2</a></sup> Para una cuenta de España, las tarifas publicadas son:</p>
+<ul>
+<li><strong>Stripe:</strong> 1,5 % + 0,25 € con tarjetas estándar del Espacio Económico Europeo. Otras tarjetas cuestan más.<sup><a href="#f9">9</a></sup></li>
+<li><strong>PayPal:</strong> 2,90 % + 0,35 € con compradores del Espacio Económico Europeo.<sup><a href="#f10">10</a></sup></li>
+</ul>
+<p>Pon tu página de Ko-fi en euros: solo se convierten los pagos hechos en otra moneda, y Stripe y PayPal cobran un porcentaje por convertir.<sup><a href="#f2">2</a></sup></p>
+
+<h2 id="calculadora">Calculadora: lo que te queda en Ko-fi</h2>
+<p>Nada de lo que escribes sale de tu navegador.</p>
+<div class="card">
+<div class="grid">
+<label>Qué cobras
+<select id="tipo"><option value="v">Venta de tienda, membresía o encargo</option><option value="t">Propina de una vez</option></select></label>
+<label>Modo de Ko-fi
+<select id="plan"><option value="std">Standard (cuentas nuevas): 5 % en todo</option><option value="free">Free: 0 % en propinas, 5 % en lo demás</option><option value="gold">Gold: 12 $/mes, 0 %</option></select></label>
+<label>Cobras con
+<select id="proc"><option value="stripe">Stripe (tarjeta del EEE): 1,5 % + 0,25 €</option><option value="paypal">PayPal (comprador del EEE): 2,90 % + 0,35 €</option></select></label>
+<label>Precio o importe (€)
+<span id="ayp">Sin IVA: el IVA que pongas abajo se suma encima.</span>
+<input type="number" id="p" value="5" min="0" step="0.5"></label>
+<label id="liva">IVA que añades (%)
+<span>El que tengas configurado en «Sales tax». 0 si no añades ninguno.</span>
+<input type="number" id="v" value="21" min="0" max="27" step="1"></label>
+<label>Cobros al mes
+<input type="number" id="n" value="20" min="0" step="1"></label>
+<label id="lfx">Cambio: 1 dólar = … euros
+<span>Solo para la cuota de Gold. Valor de ejemplo: pon el de hoy.</span>
+<input type="number" id="fx" value="0.90" min="0.5" max="1.5" step="0.01"></label>
+</div>
+<dl class="out" id="out" aria-live="polite" style="margin-top:16px"></dl>
+<p class="mut" id="nota"></p>
+</div>
+
+<h3>La cuenta al revés: ¿qué precio pongo?</h3>
+<div class="card">
+<div class="grid">
+<label>Quiero que me queden (€) por venta
+<input type="number" id="q" value="4" min="0" step="0.5"></label>
+</div>
+<p id="rev" aria-live="polite" style="font-size:1.1rem;margin-bottom:0"></p>
+</div>
+
+<div class="aviso"><strong>Qué NO incluye.</strong> Tus impuestos, los reembolsos, las conversiones de moneda y los recargos de Stripe o PayPal por tarjetas o compradores de fuera del Espacio Económico Europeo. El IVA que aparece apartado <strong>no es dinero tuyo</strong>: te llega a tu cuenta, pero lo tienes que ingresar tú.</div>
+
+<h2 id="ejemplos">Ejemplos: lo que te queda por venta de tienda</h2>
+<p class="mut">Modo Standard o Free (5 %), con un 21 % de IVA añadido encima del precio.</p>
+<div class="tw"><table id="ej">
+<thead><tr><th class="n">Precio</th><th class="n">Cobrando con Stripe</th><th class="n">Cobrando con PayPal</th><th class="n">IVA que apartas</th></tr></thead>
+<tbody></tbody></table></div>
+<p>En precios bajos la diferencia entre cobrar con Stripe o con PayPal se nota: la parte fija de PayPal es 10 céntimos mayor y su porcentaje casi el doble. Puedes conectar los dos; el comprador elige.<sup><a href="#f5">5</a></sup></p>
+
+<h2 id="iva">El IVA: en Ko-fi es cosa tuya</h2>
+<p><strong>Ko-fi no es el vendedor.</strong> Lo dice así: no es el «merchant of record» de ninguna venta, no cobra ni ingresa el IVA por ti, y calcularlo e ingresarlo es responsabilidad del creador. El vendedor eres tú; el comprador te compra a ti.<sup><a href="#f6">6</a> <a href="#f7">7</a></sup></p>
+<p><strong>Lo que sí te da es la herramienta.</strong> En «More &gt; Account &amp; Billing &gt; Sales tax» añades los países donde te toca cobrar IVA y el porcentaje de cada uno. Ko-fi lo suma al precio en tienda, membresías y encargos, y te llega todo junto, IVA incluido, a tu Stripe o PayPal. Cada producto se puede marcar como exento.<sup><a href="#f6">6</a> <a href="#f7">7</a></sup></p>
+<p><strong>Qué dice la Agencia Tributaria de las descargas.</strong> Los productos digitales vendidos a particulares de otros países de la UE tributan donde está el cliente. Hay una excepción mientras no pases de 10.000 € al año en ese tipo de ventas: entonces tributan en España. Por encima, se declara con la ventanilla única, modelo 369, cada trimestre.<sup><a href="#f11">11</a> <a href="#f12">12</a></sup> Si te corresponde repercutir IVA o no, y desde cuándo, depende de tu situación fiscal: eso es de asesor.</p>
+<p><strong>Compradores de fuera de la UE.</strong> Las reglas de arriba son las de la Unión Europea. Ko-fi recuerda que cada país tiene sus propios umbrales para registrarse y cobrar impuestos, y que no hace falta añadir en «Sales tax» todos los países donde tengas compradores: depende de dónde estés obligado.<sup><a href="#f6">6</a></sup> Qué te toca con un comprador de Estados Unidos o del Reino Unido no lo hemos comprobado: pregúntalo.</p>
+<p><strong>Por qué importa al elegir.</strong> En Etsy, en itch.io y en Gumroad la plataforma cobra el IVA de las descargas y lo ingresa ella. En Ko-fi ese trabajo es tuyo. Si vas a vender descargas a compradores de varios países y no quieres ese trámite, es el motivo principal para mirar otra plataforma: lo tienes comparado en <a href="./">la calculadora general</a>.</p>
+<p><strong>Propinas y renta.</strong> Ko-fi avisa de que casi todo lo que se gana ahí, propinas incluidas, suele estar sujeto al impuesto sobre la renta y hay que declararlo. Desde «Payments and orders» se descarga un CSV con todos los cobros y el impuesto cobrado.<sup><a href="#f6">6</a></sup></p>
+
+<h2 id="cobrar">Cómo y cuándo se cobra</h2>
+<div class="tw"><table id="cob">
+<tbody>
+<tr><th>Dónde</th><td>En tu propia cuenta de Stripe o de PayPal. Hace falta al menos una de las dos: Ko-fi no guarda tu dinero.<sup><a href="#f1">1</a> <a href="#f5">5</a></sup></td></tr>
+<tr><th>Cuándo</th><td>Al momento, en cada pago.<sup><a href="#f5">5</a></sup> De ahí a tu banco mandan los plazos de Stripe o de PayPal, que no hemos comprobado.</td></tr>
+<tr><th>Mínimo</th><td>No hay saldo mínimo ni calendario de pagos.<sup><a href="#f5">5</a></sup></td></tr>
+<tr><th>Moneda</th><td>Puedes poner la página en euros.<sup><a href="#f2">2</a></sup></td></tr>
+<tr><th>Cómo ves la comisión</th><td>El 5 % de Ko-fi aparece en Stripe como «Application Fee» y en PayPal como «Partner Fee».<sup><a href="#f2">2</a></sup></td></tr>
+<tr><th>Reembolsos y disputas</th><td>Se resuelven entre el comprador y tú. Ko-fi pide que fijes tus condiciones de venta; el comprador las acepta antes de pagar.<sup><a href="#f7">7</a></sup></td></tr>
+</tbody></table></div>
+<div class="aviso"><strong>Ojo con tu nombre en PayPal.</strong> Según Ko-fi, una cuenta personal de PayPal suele enseñar al comprador tu nombre legal y tu correo. Con una cuenta Business eliges el nombre y el correo que se muestran. Con Stripe, el comprador suele ver en su extracto el «descriptor» que tú configuras.<sup><a href="#f8">8</a></sup></div>
+
+<h2 id="consejos">Cuatro cosas prácticas</h2>
+<ul>
+<li><strong>Decide lo del modo Standard el primer día.</strong> Si vives de propinas, el 5 % es evitable. Si usas las funciones extra, puede compensarte.</li>
+<li><strong>Configura el IVA antes de la primera venta</strong> de tienda, no después. Lo que no cobraste al comprador lo acabas poniendo tú.</li>
+<li><strong>Conecta Stripe además de PayPal.</strong> Para una cuenta de España es más barato por venta.</li>
+<li><strong>No vendas suelto lo muy barato.</strong> La parte fija del cobro (0,25 € o 0,35 €) pesa mucho por debajo de 3 €.</li>
+</ul>
+
+<h2 id="comprobado">Qué está comprobado y qué no</h2>
+<ul>
+<li><strong>Comprobado el 1-1-2027 en las páginas oficiales de Ko-fi:</strong> los porcentajes de cada modo, que las cuentas nuevas empiezan en Standard y cómo quitarlo, el precio y las condiciones de Gold, que el cobro es directo y sin mínimo, y todo lo dicho sobre impuestos y datos personales.</li>
+<li><strong>Comprobado el 1-1-2027 en Stripe España, PayPal España y la Agencia Tributaria:</strong> las tarifas de cobro y las reglas del IVA de los servicios digitales.</li>
+<li><strong>Supuestos nuestros:</strong> que el 5 % de Ko-fi se calcula sobre el precio sin el IVA añadido (Ko-fi no lo detalla); que Stripe y PayPal aplican su comisión sobre el total cobrado, IVA incluido; el cambio dólar-euro de la cuota de Gold.</li>
+<li><strong>Sin comprobar:</strong> nada de esto contra un cobro real, porque no hemos vendido en Ko-fi; el IVA o impuesto que toque con compradores de fuera de la UE; los recargos por tarjetas o compradores de fuera del Espacio Económico Europeo; los plazos para pasar el dinero de Stripe o PayPal al banco.</li>
+</ul>
+
+<h2 id="fuentes">Fuentes</h2>
+<p class="mut">Todas consultadas el 1 de enero de 2027. Las de Ko-fi están en inglés.</p>
+<ol class="fuentes">
+<li id="f1">Ko-fi, «Pricing»: <a href="https://ko-fi.com/pricing" rel="noopener">ko-fi.com/pricing</a></li>
+<li id="f2">Ko-fi, «Does Ko-fi take a fee?»: <a href="https://help.ko-fi.com/hc/en-us/articles/360002506494-Does-Ko-fi-take-a-fee" rel="noopener">help.ko-fi.com/…/Does-Ko-fi-take-a-fee</a></li>
+<li id="f3">Ko-fi, «What is Ko-fi Standard?»: <a href="https://help.ko-fi.com/hc/en-us/articles/25143210488477-What-is-Ko-fi-Standard" rel="noopener">help.ko-fi.com/…/What-is-Ko-fi-Standard</a></li>
+<li id="f4">Ko-fi, «Ko-fi Gold»: <a href="https://ko-fi.com/gold" rel="noopener">ko-fi.com/gold</a></li>
+<li id="f5">Ko-fi, «How do I get paid?»: <a href="https://help.ko-fi.com/hc/en-us/articles/115003980093-How-do-I-get-paid" rel="noopener">help.ko-fi.com/…/How-do-I-get-paid</a></li>
+<li id="f6">Ko-fi, «How tax works on Ko-fi»: <a href="https://help.ko-fi.com/hc/en-us/articles/10792069957661-How-tax-works-on-Ko-fi" rel="noopener">help.ko-fi.com/…/How-tax-works-on-Ko-fi</a></li>
+<li id="f7">Ko-fi, «Ko-fi Shop - Sell digital &amp; physical products»: <a href="https://help.ko-fi.com/hc/en-us/articles/360009712917-Ko-fi-Shop-FAQ" rel="noopener">help.ko-fi.com/…/Ko-fi-Shop-FAQ</a></li>
+<li id="f8">Ko-fi, «What personal information is shared on Ko-fi as a creator?»: <a href="https://help.ko-fi.com/hc/en-us/articles/115004001294-What-personal-information-is-shared-on-Ko-fi-as-a-creator" rel="noopener">help.ko-fi.com/…/What-personal-information-is-shared</a></li>
+<li id="f9">Stripe España, tarifas (1,5 % + 0,25 € para tarjetas estándar del EEE): <a href="https://stripe.com/es/pricing" rel="noopener">stripe.com/es/pricing</a></li>
+<li id="f10">PayPal España, tarifas de vendedor (2,90 % + 0,35 EUR; actualizada el 4-11-2026): <a href="https://www.paypal.com/es/business/paypal-business-fees" rel="noopener">paypal.com/es/business/paypal-business-fees</a></li>
+<li id="f11">Agencia Tributaria, «IVA de telecomunicaciones y servicios electrónicos» (dónde tributan y umbral de 10.000 €): <a href="https://sede.agenciatributaria.gob.es/Sede/iva/iva-comercio-electronico/iva-telecomunicaciones-servicios-electronicos.html" rel="noopener">sede.agenciatributaria.gob.es/…/iva-telecomunicaciones-servicios-electronicos.html</a></li>
+<li id="f12">Agencia Tributaria, presentación del modelo 369 (trimestral en el régimen de la Unión): <a href="https://sede.agenciatributaria.gob.es/Sede/iva/iva-comercio-electronico/presentacion-autoliquidaciones-periodicas-modelo-369.html" rel="noopener">sede.agenciatributaria.gob.es/…/presentacion-autoliquidaciones-periodicas-modelo-369.html</a></li>
+</ol>
+<p>¿Dudas entre Ko-fi y otra plataforma? Compara lo que te queda en seis de ellas en <a href="./">la calculadora general</a>. También tienes el detalle de <a href="etsy.html">Etsy</a>, de <a href="itch.html">itch.io</a> y de <a href="gumroad.html">Gumroad</a>.</p>
+</main>
+
+<footer>
+<p>Página sin cookies, sin rastreadores y sin anuncios. Ko-fi, Stripe y PayPal son marcas de sus dueños y se citan solo para explicarlas; esta página no tiene relación con ellas.</p>
+<p>Datos del 1 de enero de 2027. Hecha con ayuda de IA y revisada dato a dato contra las fuentes enlazadas.</p>
+<p>Del mismo autor: <a href="https://resck0.github.io/sale-a-cuenta/">Sale a cuenta</a>, calculadoras gratis para poner precios.</p>
+</footer>
+
+<script>
+"use strict";
+// o: p precio sin IVA, v IVA añadido %, tip (propina de una vez), plan std|free|gold, proc stripe|paypal, n cobros/mes, fx dólar->euro
+function tasa(o){return o.plan==="gold"?0:(o.tip&&o.plan==="free"?0:0.05);}
+function pago(o){return o.proc==="paypal"?{a:0.029,b:0.35}:{a:0.015,b:0.25};}
+function kofi(o){
+  var v=o.tip?0:o.v/100, iva=o.p*v, paga=o.p+iva, k=pago(o);
+  var com=tasa(o)*o.p, cob=paga>0?k.a*paga+k.b:0;
+  var bruto=o.p-com-cob, neto=Math.max(0,bruto), gold=o.plan==="gold"?12*o.fx:0;
+  return {iva:iva,paga:paga,com:com,cob:cob,neto:neto,bajo:bruto<0,pct:o.p>0?100*neto/o.p:0,gold:gold,mes:o.n*neto-gold,ivames:o.n*iva};
+}
+function precioPara(q,o){
+  var v=o.tip?0:o.v/100,k=pago(o),den=1-tasa(o)-k.a*(1+v);
+  return (q+k.b)/den;
+}
+if(typeof module!=="undefined"){module.exports={kofi:kofi,precioPara:precioPara};}
+else(function(){
+  var eur=new Intl.NumberFormat("es-ES",{style:"currency",currency:"EUR"}),malos=0;
+  function g(id){return document.getElementById(id);}
+  function num(id,def,max,min){var e=g(id),x=parseFloat(e.value),ok=isFinite(x)&&x>=(min||0)&&(max===undefined||x<=max);if(ok)e.removeAttribute("aria-invalid");else{e.setAttribute("aria-invalid","true");malos++;}return ok?x:def;}
+  function pinta(){
+    malos=0;
+    var tip=g("tipo").value==="t",plan=g("plan").value;
+    g("liva").style.display=tip?"none":"";
+    g("lfx").style.display=plan==="gold"?"":"none";
+    g("ayp").textContent=tip?"Lo que te da la persona.":"Sin IVA: el IVA que pongas abajo se suma encima.";
+    var o={tip:tip,plan:plan,proc:g("proc").value,p:num("p",5),v:tip?0:num("v",21,27),n:num("n",0),fx:plan==="gold"?num("fx",0.9,1.5,0.5):0.9};
+    var q=num("q",4);
+    var x=kofi(o),dl=g("out");dl.textContent="";
+    function fila(a,b,c){var dt=document.createElement("dt");dt.textContent=a;var dd=document.createElement("dd");dd.textContent=b;if(c)dd.className=c;dl.appendChild(dt);dl.appendChild(dd);}
+    fila(tip?"Te pagan":"El comprador paga",eur.format(x.paga));
+    if(!tip)fila("IVA que cobras y tienes que ingresar tú","− "+eur.format(x.iva));
+    fila("Comisión de Ko-fi ("+(tasa(o)*100)+" %)","− "+eur.format(x.com));
+    fila(o.proc==="paypal"?"PayPal (2,90 % + 0,35 €)":"Stripe (1,5 % + 0,25 €)","− "+eur.format(x.cob));
+    fila(tip?"Te queda por propina":"Te queda por venta",eur.format(x.neto)+" ("+Math.round(x.pct)+" %)","tot");
+    if(plan==="gold")fila("Cuota de Gold (12 $ al mes)","− "+eur.format(x.gold));
+    fila("Te queda al mes",eur.format(x.mes),"tot");
+    var t="";
+    if(!tip&&x.ivames>0)t="Además te llegan "+eur.format(x.ivames)+" de IVA al mes que no son tuyos. ";
+    if(plan!=="gold"&&x.com>0){var ahorro=o.n*x.com;t+=ahorro>12*0.9?"Con estas ventas, Gold te ahorraría comisión (pagas "+eur.format(ahorro)+" al mes de 5 %).":"Con estas ventas Gold no compensa: pagas "+eur.format(ahorro)+" al mes de 5 %, menos que su cuota.";}
+    if(x.bajo)t="Con ese importe las comisiones superan lo que cobras: no te queda nada. "+t;
+    if(malos)t="Hay campos vacíos o fuera de rango (marcados en rojo): en su lugar se usa el valor por defecto. "+t;
+    g("nota").textContent=t;
+    var pr=precioPara(q,o),chk=kofi({tip:tip,plan:plan,proc:o.proc,p:pr,v:o.v,n:0,fx:o.fx});
+    g("rev").textContent=(tip?"Con una propina de ":"Pon el precio a ")+eur.format(pr)+(tip?" te quedarán ":" y te quedarán ")+eur.format(chk.neto)+(tip?".":" por venta"+(chk.iva>0?" (el comprador pagará "+eur.format(chk.paga)+" con el IVA).":"."));
+  }
+  var tb=g("ej").tBodies[0];
+  [2,3,5,10,20].forEach(function(p){
+    var a=kofi({p:p,v:21,plan:"std",proc:"stripe",n:0,fx:0.9}),b=kofi({p:p,v:21,plan:"std",proc:"paypal",n:0,fx:0.9});
+    var tr=document.createElement("tr");
+    [eur.format(p),eur.format(a.neto)+" ("+Math.round(a.pct)+" %)",eur.format(b.neto)+" ("+Math.round(b.pct)+" %)",eur.format(a.iva)].forEach(function(s){var td=document.createElement("td");td.className="n";td.textContent=s;tr.appendChild(td);});
+    tb.appendChild(tr);
+  });
+  ["tipo","plan","proc","p","v","n","fx","q"].forEach(function(id){g(id).addEventListener("input",pinta);g(id).addEventListener("change",pinta);});
+  pinta();
+})();
+</script>
+</body>
+</html>
