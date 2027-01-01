@@ -45,7 +45,18 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 sup a{text-decoration:none;font-size:.75rem}
 #res td:first-child,#res th:first-child{position:sticky;left:0;background:var(--bg);z-index:1}
 input[aria-invalid=true]{border-color:#b3261e;outline:2px solid #b3261e}
-@media (max-width:640px){#res td:nth-child(6),#res th:nth-child(6){display:none}#res th,#res td{padding:8px 6px}#res .tag{white-space:normal}}
+@media (max-width:640px){
+#res thead{display:none}
+#res,#res tbody{display:block}
+#res tr{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0}
+#res td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right;white-space:normal;position:static;background:none}
+#res td::before{content:attr(data-l);color:var(--mut);text-align:left;font-size:.85rem}
+#res td:first-child{font-size:1.05rem;padding-bottom:6px;justify-content:flex-start;position:static;background:none}
+#res td:first-child::before{content:none}
+#res td.mes{font-weight:700;font-size:1.05rem}
+#res td.b{display:none}
+#res .tag{white-space:normal}
+}
 ol.fuentes li{margin:.35em 0;font-size:.9rem;word-break:break-word}
 footer{padding:30px 18px 50px;color:var(--mut);font-size:.88rem}
 </style>
@@ -200,6 +211,8 @@ footer{padding:30px 18px 50px;color:var(--mut);font-size:.88rem}
 <li><strong>Si ves un error</strong> o una tarifa ha cambiado, la fecha de arriba te dice de cuándo son los datos: fíate siempre de la página oficial enlazada.</li>
 </ul>
 
+<p><strong>¿Vas a vender en itch.io?</strong> Tienes el detalle (modos de cobro, entrevista fiscal, retiradas y costes que no se ven) en <a href="itch.html">Vender en itch.io desde España</a>.</p>
+
 <h2 id="enlaces">Las seis plataformas</h2>
 <p class="mut">Enlaces normales a la web oficial, sin afiliación.</p>
 <ul>
@@ -283,14 +296,14 @@ if(typeof document!=="undefined"){(function(){
     var r=calcular(o),tb=document.querySelector("#res tbody");tb.textContent="";
     r.forEach(function(x){
       var tr=document.createElement("tr");
-      function td(t,c){var e=document.createElement("td");e.textContent=t;if(c)e.className=c;tr.appendChild(e);return e;}
+      function td(t,c,l){var e=document.createElement("td");e.textContent=t;if(c)e.className=c;if(l)e.setAttribute("data-l",l);tr.appendChild(e);return e;}
       td(x.n).style.fontWeight="600";
-      td(eur.format(x.neto),"n"+(x.neto<0?" neg":""));
-      td(x.pct.toFixed(0)+" %","n"+(x.neto<0?" neg":""));
-      td(x.m?eur.format(x.m):"—","n");
-      td(eur.format(x.mes),"n"+(x.mes<0?" neg":""));
-      var b=td("");var bar=document.createElement("div");bar.className="barra";var i=document.createElement("i");i.style.width=Math.max(0,Math.min(100,x.pct)).toFixed(0)+"%";bar.appendChild(i);b.appendChild(bar);
-      var iv=td("");var s=document.createElement("span");s.className="tag"+(x.tu?" t2":"");s.textContent=x.iva;iv.appendChild(s);
+      td(eur.format(x.neto),"n"+(x.neto<0?" neg":""),"Te queda por venta");
+      td(x.pct.toFixed(0)+" %","n"+(x.neto<0?" neg":""),"% del precio");
+      td(x.m?eur.format(x.m):"—","n","Cuota fija al mes");
+      td(eur.format(x.mes),"n mes"+(x.mes<0?" neg":""),"Te queda al mes");
+      var b=td("","b");var bar=document.createElement("div");bar.className="barra";var i=document.createElement("i");i.style.width=Math.max(0,Math.min(100,x.pct)).toFixed(0)+"%";bar.appendChild(i);b.appendChild(bar);
+      var iv=td("","","El IVA de la venta");var s=document.createElement("span");s.className="tag"+(x.tu?" t2":"");s.textContent=x.iva;iv.appendChild(s);
       tb.appendChild(tr);
     });
     var anual=o.p*o.n*12/o.fx, nota="Con "+eur.format(o.p)+" de precio y "+o.n+" ventas al mes. El comprador paga "+eur.format(o.p*(1+o.v/100))+" con el IVA.";
